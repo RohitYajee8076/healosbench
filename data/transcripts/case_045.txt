@@ -1,0 +1,21 @@
+Doctor: Good afternoon, Mr. Mitchell. I see from the chart this is a follow-up for your ADHD. How's the Adderall working?
+
+Patient: It helps a lot with focus during the day, but by evening it wears off and I crash. I also haven't been sleeping well. And I've lost about ten pounds since starting it two months ago.
+
+Doctor: What dose are you on?
+
+Patient: Adderall XR 20 mg, I take it every morning.
+
+Doctor: The appetite suppression and insomnia are common side effects. Your weight loss concerns me a bit. Let's check vitals. BP 128/82, HR 86, temp 98.5, SpO2 99.
+
+Doctor: Your heart rate is a bit elevated, which can happen with stimulants. I'd like to try switching you to a lower dose - Adderall XR 15 mg by mouth every morning. If focus is still adequate at that dose and the side effects improve, we'll keep it there.
+
+Doctor: For the insomnia, take your medication before 8 AM if possible. Good sleep hygiene - no screens before bed, consistent sleep schedule. If sleep is still an issue at the next visit, we can consider Melatonin 3 mg at bedtime.
+
+Doctor: Make sure you're eating regular meals even if you're not hungry. Set alarms to remind yourself if needed.
+
+Doctor: Follow up in one month to reassess.
+
+Patient: Should I be worried about the heart rate?
+
+Doctor: At 86 it's mildly elevated but not dangerous. We'll keep an eye on it. If it consistently stays above 100, we may need to reconsider the medication.

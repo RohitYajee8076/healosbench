@@ -1,0 +1,15 @@
+Doctor: Hey there. Quick visit today?
+
+Patient: Yeah, I just need a refill on my allergy meds. My allergies have been acting up - sneezing, runny nose, itchy eyes. Same as every spring.
+
+Doctor: Any new symptoms? Sinus pressure, fever, colored drainage?
+
+Patient: Nope, just the usual.
+
+Doctor: Alright. I'm renewing your Fluticasone nasal spray, that's Flonase, two sprays each nostril once daily. And your Loratadine, Claritin, 10 mg by mouth daily. Continue those through allergy season.
+
+Doctor: If your eyes are really bothering you, you can add Ketotifen eye drops, one drop each eye twice daily.
+
+Doctor: No vitals needed for a med refill. No follow-up unless things change. Allergic rhinitis, ICD-10 J30.1.
+
+Patient: Perfect. Thanks, Doc.

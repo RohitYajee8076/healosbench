@@ -1,0 +1,23 @@
+Doctor: Good morning, Ms. Rivera. You mentioned on the phone you've been feeling very tired lately?
+
+Patient: Yes, Doctor. For the past two months, I've been exhausted. I sleep eight or nine hours and still wake up tired. I've also been feeling cold all the time and I've gained about ten pounds without changing my diet.
+
+Doctor: Any hair loss, dry skin, or constipation?
+
+Patient: Actually, yes - my hair has been falling out more than usual, and my skin is really dry.
+
+Doctor: Any changes in your menstrual cycle?
+
+Patient: It's been heavier than normal.
+
+Doctor: Let me get your vitals. Blood pressure 108/68, heart rate 58, temperature 97.6, oxygen sat 99.
+
+Doctor: Your symptoms and your low heart rate and low temperature are very suggestive of hypothyroidism. I'm going to order a TSH and free T4 today. I suspect your TSH will be elevated.
+
+Doctor: I'm not going to start any medication until we get the labs back. My nurse will call you with results in two to three days. If it confirms hypothyroidism, which I strongly suspect, we'll start you on Levothyroxine.
+
+Doctor: Come back in two weeks once we have the lab results to discuss treatment.
+
+Patient: Could it be something else?
+
+Doctor: We'll also check a CBC and iron studies to rule out anemia, and a metabolic panel. But the combination of fatigue, weight gain, cold intolerance, dry skin, hair loss, and heavy periods is classic for an underactive thyroid.

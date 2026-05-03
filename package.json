@@ -1,0 +1,22 @@
+{
+  "name": "healosbench",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel --filter './apps/*' dev",
+    "dev:server": "cd apps/server && bun --watch src/index.ts",
+    "dev:web": "cd apps/web && npx next dev --port 3000",
+    "build": "bun run --filter @healosbench/web build",
+    "test": "bun run --filter @healosbench/server test",
+    "db:push": "bun run --filter @healosbench/db push",
+    "db:generate": "bun run --filter @healosbench/db generate",
+    "eval": "bun run --filter @healosbench/server eval"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.0"
+  }
+}

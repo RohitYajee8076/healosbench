@@ -1,0 +1,17 @@
+Doctor: Hello, I'm Dr. Martinez. What's the reason for your visit today?
+
+Patient: Well, I've been having this pain in my right shoulder for about a month now. It's worse when I reach overhead or try to sleep on that side.
+
+Doctor: Did you have any specific injury?
+
+Patient: Not that I can think of. I do play tennis on weekends, but I don't remember hurting it.
+
+Doctor: Let me examine you. Vitals first - BP 122/80, heart rate 66, temp 98.4, SpO2 99.
+
+Doctor: On shoulder exam, I see limited active range of motion in abduction and external rotation. There's a painful arc between 60 and 120 degrees. Neer and Hawkins impingement signs are positive. Rotator cuff strength is intact but painful.
+
+Doctor: This is consistent with shoulder impingement syndrome, likely rotator cuff tendinopathy. I don't think there's a full tear given your intact strength.
+
+Doctor: Plan is physical therapy referral for rotator cuff strengthening and stretching program. Take Meloxicam 15 mg by mouth once daily with food for two weeks. Avoid overhead activities and tennis until cleared by PT.
+
+Doctor: Come back in eight weeks. If not improving, we'll get an MRI.

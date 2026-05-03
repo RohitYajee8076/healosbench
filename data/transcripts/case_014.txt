@@ -1,0 +1,23 @@
+Doctor: Mr. Davis, what's going on?
+
+Patient: I've been dizzy. Like the room is spinning. It started two days ago when I rolled over in bed.
+
+Doctor: Does it happen when you change positions?
+
+Patient: Yes! When I lie down, sit up, or turn my head to the right it gets really bad. Lasts maybe 30 seconds then goes away.
+
+Doctor: Any hearing loss, ringing in the ears, nausea?
+
+Patient: Some nausea when it spins. No hearing changes.
+
+Doctor: Any new medications?
+
+Patient: No.
+
+Doctor: Vitals: BP 126/78, HR 72, temp 98.5, SpO2 99. I'm going to perform a Dix-Hallpike maneuver.
+
+Doctor: Positive Dix-Hallpike on the right side. This is benign paroxysmal positional vertigo, BPPV, ICD-10 H81.10. I'm going to perform the Epley maneuver right now to reposition the crystals in your inner ear.
+
+Doctor: There we go. You may feel a bit off for a day or two. Sleep propped up tonight, don't lie flat. If the vertigo persists, I can prescribe Meclizine 25 mg by mouth three times daily as needed.
+
+Doctor: No follow-up needed unless symptoms recur or don't resolve within a week.

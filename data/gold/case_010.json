@@ -1,0 +1,48 @@
+{
+  "chief_complaint": "Worsening shortness of breath and cough for two weeks with ankle swelling",
+  "vitals": {
+    "bp": "152/96",
+    "hr": 92,
+    "temp_f": 98.3,
+    "spo2": 93
+  },
+  "medications": [
+    {
+      "name": "Furosemide (Lasix)",
+      "dose": "40 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "10 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Carvedilol",
+      "dose": "12.5 mg",
+      "frequency": "twice daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Congestive heart failure exacerbation",
+      "icd10": "I50.9"
+    }
+  ],
+  "plan": [
+    "Increase Furosemide from 20 mg to 40 mg daily",
+    "Restart Lisinopril 10 mg daily",
+    "Continue Carvedilol 12.5 mg twice daily",
+    "Order BNP level, chest X-ray, and basic metabolic panel",
+    "Fluid restriction to 2 liters per day",
+    "Daily morning weights",
+    "Go to ER if weight gain over 3 pounds in a day or worsening breathing"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Reassess CHF exacerbation and medication compliance"
+  }
+}

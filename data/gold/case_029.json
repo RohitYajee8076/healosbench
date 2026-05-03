@@ -1,0 +1,54 @@
+{
+  "chief_complaint": "Severe sudden-onset headache, neck stiffness, and vomiting since last night",
+  "vitals": {
+    "bp": "142/88",
+    "hr": 104,
+    "temp_f": 102.8,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Ceftriaxone",
+      "dose": "2 g",
+      "frequency": "stat",
+      "route": "IV"
+    },
+    {
+      "name": "Vancomycin",
+      "dose": "1 g",
+      "frequency": "stat",
+      "route": "IV"
+    },
+    {
+      "name": "Dexamethasone",
+      "dose": "0.15 mg/kg",
+      "frequency": "with first antibiotic dose",
+      "route": "IV"
+    },
+    {
+      "name": "Acetaminophen",
+      "dose": "1000 mg",
+      "frequency": "stat",
+      "route": "IV"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Suspected bacterial meningitis",
+      "icd10": "G00.9"
+    }
+  ],
+  "plan": [
+    "Stat CT head",
+    "Lumbar puncture if CT clear",
+    "Blood cultures x2",
+    "Empiric antibiotics: Ceftriaxone 2g IV and Vancomycin 1g IV",
+    "Dexamethasone 0.15 mg/kg IV with first antibiotic dose",
+    "Acetaminophen 1000 mg IV for fever",
+    "Admit to ICU"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Admitted to ICU for inpatient management"
+  }
+}

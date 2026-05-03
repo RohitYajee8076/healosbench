@@ -1,0 +1,21 @@
+Doctor: Ms. Taylor, welcome. So you're here about your cholesterol results?
+
+Patient: Yes, you called and said they were high?
+
+Doctor: That's right. Your total cholesterol is 268, LDL is 178, HDL is 42, and triglycerides are 240. Your 10-year cardiovascular risk score puts you in the moderate to high range, especially with your family history of heart disease.
+
+Patient: My dad had bypass surgery at 60.
+
+Doctor: Right. I'd like to start you on a statin. Atorvastatin, brand name Lipitor, 20 mg by mouth once daily at bedtime. I also want you to take fish oil, omega-3 fatty acids, 1000 mg by mouth twice daily for the triglycerides.
+
+Doctor: Vitals today: BP 126/82, HR 70, temp 98.6, SpO2 99.
+
+Doctor: Diet modifications are important too. Increase fruits, vegetables, and whole grains. Reduce saturated fats and processed foods. Exercise at least 150 minutes per week.
+
+Doctor: We'll recheck your lipid panel in three months. I also want liver function tests at that time since we're starting a statin. If you develop unexplained muscle pain, call us right away.
+
+Doctor: Diagnoses for today are hyperlipidemia, ICD-10 E78.5, and hypertriglyceridemia, ICD-10 E78.1.
+
+Patient: Is this something I'll take forever?
+
+Doctor: Many people do stay on statins long-term, but let's see how you respond first.

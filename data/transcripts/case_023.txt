@@ -1,0 +1,21 @@
+Doctor: Mr. Franklin, tell me what's going on.
+
+Patient: I've been having some burning and tingling in my feet. Both feet, mostly at night. It's been going on for months but it's getting worse.
+
+Doctor: Does anything make it better or worse?
+
+Patient: It's worse at night. Nothing really helps.
+
+Doctor: I see in your chart you have type 2 diabetes. What was your last A1c?
+
+Patient: I think 8.5, back in January.
+
+Doctor: Let me check your feet. You have decreased sensation to monofilament testing bilaterally. Ankle reflexes are diminished. Pedal pulses are present and symmetric.
+
+Doctor: Vitals today are BP 138/86, HR 78, temp 98.5, SpO2 98.
+
+Doctor: This is diabetic peripheral neuropathy, ICD-10 E11.42. We need to get your blood sugars under better control. I see you're on Metformin 500 mg twice daily. Let's increase that to 1000 mg twice daily.
+
+Doctor: For the neuropathy symptoms, I'm starting Gabapentin 300 mg by mouth at bedtime. We'll titrate up to 300 mg three times a day over the next two weeks if you tolerate it.
+
+Doctor: I also want you to check your feet daily for cuts or sores, wear well-fitting shoes, and avoid going barefoot. Let's recheck your A1c and see you in three months.

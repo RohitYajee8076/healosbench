@@ -1,0 +1,15 @@
+Doctor: Mrs. White, let's go over how things have been since we started you on the new blood pressure medication last month.
+
+Patient: Much better, I think. I've been checking at home and it's been around 125 to 130 over 80.
+
+Doctor: That's great improvement. Any side effects from the Losartan?
+
+Patient: No, I've been tolerating it fine. 50 mg once a day, right?
+
+Doctor: Correct. Vitals in office today: BP 128/78, HR 72, temp 98.5, SpO2 99.
+
+Doctor: Your blood pressure is now well controlled. Continue Losartan 50 mg daily. Your labs from last week look good - potassium is normal, creatinine is stable.
+
+Doctor: Keep up the lifestyle modifications. Next follow-up in six months for routine check.
+
+Patient: Wonderful. Thank you, Doctor.

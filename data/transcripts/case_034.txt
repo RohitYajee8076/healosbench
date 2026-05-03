@@ -1,0 +1,29 @@
+Doctor: What brings you to the clinic today?
+
+Patient: I've had diarrhea for four days. Like watery diarrhea, maybe six or seven times a day. And stomach cramps.
+
+Doctor: Any blood in the stool?
+
+Patient: No blood.
+
+Doctor: Any fever, vomiting?
+
+Patient: I threw up once on the first day. No real fever.
+
+Doctor: Did you eat anything unusual? Travel recently?
+
+Patient: I went to a buffet restaurant five days ago.
+
+Doctor: Anyone else who ate there get sick?
+
+Patient: My wife had some stomach issues too, but hers resolved.
+
+Doctor: BP 110/68, HR 86, temp 98.8, SpO2 99. Your mucous membranes look a bit dry. Let me check - yes, mild signs of dehydration.
+
+Doctor: This is acute infectious gastroenteritis, likely viral or food-borne, ICD-10 A09. We don't need antibiotics for this.
+
+Doctor: Most important thing is rehydration. I want you to drink an oral rehydration solution - Pedialyte or similar - frequently throughout the day. Small sips. Avoid dairy and fatty foods for now. BRAT diet - bananas, rice, applesauce, toast.
+
+Doctor: If the diarrhea doesn't resolve in another three days, or if you see blood, develop high fever, or can't keep fluids down, come back.
+
+Doctor: No medications needed. No follow-up unless it doesn't resolve.

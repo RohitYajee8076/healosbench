@@ -1,0 +1,13 @@
+Doctor: Hi, what brings you in?
+
+Patient: Sore throat. Really painful, started yesterday.
+
+Doctor: Fever?
+
+Patient: I think so, I felt hot last night.
+
+Doctor: Let me take a look. Your vitals are blood pressure 114/70, heart rate 82, temperature 101.2, oxygen sat 99. Oropharynx shows erythema and tonsillar exudate bilaterally. Tender anterior cervical lymph nodes. No cough.
+
+Doctor: Your rapid strep test is positive. This is strep pharyngitis, ICD-10 J02.0. I'm prescribing Amoxicillin 500 mg by mouth three times a day for ten days. Take Ibuprofen 400 mg every six hours as needed for pain and fever. Rest, fluids, and you're contagious for 24 hours after starting the antibiotic so stay home from work tomorrow.
+
+Patient: Got it. Thanks.

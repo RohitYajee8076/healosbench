@@ -1,0 +1,33 @@
+{
+  "chief_complaint": "Right knee pain, swelling, and stiffness for two weeks",
+  "vitals": {
+    "bp": "132/84",
+    "hr": 70,
+    "temp_f": 98.6,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Naproxen",
+      "dose": "500 mg",
+      "frequency": "twice daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Osteoarthritis of the right knee",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Order right knee X-rays",
+    "Naproxen 500 mg twice daily with food",
+    "Referral to physical therapy",
+    "Consider cortisone injection if conservative measures fail"
+  ],
+  "follow_up": {
+    "interval_days": 42,
+    "reason": "Reassess knee pain and review X-ray results"
+  }
+}

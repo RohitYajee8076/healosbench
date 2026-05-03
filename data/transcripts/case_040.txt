@@ -1,0 +1,25 @@
+Doctor: Ms. Brown, you called about a yeast infection?
+
+Patient: Yes, it's itchy and there's a thick white discharge. I've had these before but the over-the-counter stuff didn't work this time.
+
+Doctor: How long has it been going on?
+
+Patient: About five days. I tried Monistat for three days and it didn't help.
+
+Doctor: Any odor to the discharge? Pelvic pain?
+
+Patient: No odor. No pain, just the itching.
+
+Doctor: Are you on any antibiotics?
+
+Patient: I just finished a course of Amoxicillin for a sinus infection two weeks ago.
+
+Doctor: That's likely what triggered it. I'll do a quick exam. Vulvar erythema present. White, cottage-cheese-like discharge. No cervical motion tenderness.
+
+Doctor: I didn't get full vitals since you're young and this is a straightforward visit. Temp is 98.4.
+
+Doctor: This is vulvovaginal candidiasis, ICD-10 B37.3. Since the topical didn't work, I'm going to prescribe Fluconazole, that's Diflucan, 150 mg by mouth once. Single dose. If symptoms aren't resolved in a week, come back.
+
+Patient: Just one pill?
+
+Doctor: Just one. It's very effective. You should feel better in a day or two.

@@ -1,0 +1,39 @@
+{
+  "chief_complaint": "Itchy red rash on arms and torso for three days",
+  "vitals": {
+    "bp": null,
+    "hr": 72,
+    "temp_f": 98.4,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Triamcinolone acetonide 0.1% cream",
+      "dose": "0.1%",
+      "frequency": "twice daily",
+      "route": "topical"
+    },
+    {
+      "name": "Cetirizine (Zyrtec)",
+      "dose": "10 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Allergic contact dermatitis",
+      "icd10": "L23.9"
+    }
+  ],
+  "plan": [
+    "Switch back to previous laundry detergent",
+    "Triamcinolone acetonide 0.1% cream to affected areas twice daily for 2 weeks",
+    "Cetirizine 10 mg daily for itching",
+    "Return if rash spreads or worsens"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

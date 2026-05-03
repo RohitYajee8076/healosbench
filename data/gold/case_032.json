@@ -1,0 +1,44 @@
+{
+  "chief_complaint": "Heavy menstrual periods and severe cramps for six months with fatigue",
+  "vitals": {
+    "bp": "104/66",
+    "hr": 92,
+    "temp_f": 98.4,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Ferrous sulfate",
+      "dose": "325 mg",
+      "frequency": "twice daily",
+      "route": "oral"
+    },
+    {
+      "name": "Tranexamic acid",
+      "dose": "1300 mg",
+      "frequency": "TID for first 5 days of period",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Menorrhagia",
+      "icd10": null
+    },
+    {
+      "description": "Suspected iron deficiency anemia",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Order CBC, iron studies, and ferritin",
+    "Order pelvic ultrasound",
+    "Ferrous sulfate 325 mg twice daily with orange juice",
+    "Tranexamic acid 1300 mg TID for first 5 days of period",
+    "Review labs and ultrasound results at follow-up"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Review lab results and pelvic ultrasound findings"
+  }
+}

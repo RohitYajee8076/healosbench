@@ -1,0 +1,44 @@
+{
+  "chief_complaint": "Bilateral foot burning and tingling, worse at night, worsening over months",
+  "vitals": {
+    "bp": "138/86",
+    "hr": 78,
+    "temp_f": 98.5,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Metformin",
+      "dose": "1000 mg",
+      "frequency": "BID",
+      "route": "oral"
+    },
+    {
+      "name": "Gabapentin",
+      "dose": "300 mg",
+      "frequency": "daily at bedtime, titrate to TID",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Diabetic peripheral neuropathy",
+      "icd10": "E11.42"
+    },
+    {
+      "description": "Type 2 diabetes mellitus, poorly controlled",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Increase Metformin from 500 mg to 1000 mg BID",
+    "Start Gabapentin 300 mg at bedtime, titrate to 300 mg TID over 2 weeks",
+    "Daily foot inspections for cuts or sores",
+    "Wear well-fitting shoes, avoid going barefoot",
+    "Recheck A1c at next visit"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Recheck A1c and neuropathy symptom management"
+  }
+}

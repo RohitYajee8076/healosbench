@@ -1,0 +1,27 @@
+{
+  "chief_complaint": "Tingling in hands, transient blurry vision, and left leg weakness in a 28-year-old",
+  "vitals": {
+    "bp": "114/72",
+    "hr": 76,
+    "temp_f": 98.4,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Suspected multiple sclerosis",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Urgent MRI brain and cervical spine with and without contrast",
+    "Visual evoked potentials",
+    "Basic labs including B12 level",
+    "Referral to neurology",
+    "ER if leg weakness progresses, severe visual changes, or urinary retention"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Referred to neurology for urgent evaluation"
+  }
+}

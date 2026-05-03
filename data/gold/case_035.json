@@ -1,0 +1,32 @@
+{
+  "chief_complaint": "Hypertension follow-up, one month after starting Losartan",
+  "vitals": {
+    "bp": "128/78",
+    "hr": 72,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Losartan",
+      "dose": "50 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Essential hypertension, controlled",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Continue Losartan 50 mg daily",
+    "Continue lifestyle modifications",
+    "Labs reviewed - potassium and creatinine normal"
+  ],
+  "follow_up": {
+    "interval_days": 180,
+    "reason": "Routine hypertension check"
+  }
+}

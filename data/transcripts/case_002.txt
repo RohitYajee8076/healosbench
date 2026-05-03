@@ -1,0 +1,25 @@
+Doctor: Hello, Mrs. Garcia. I see you're here for your diabetes follow-up. How have things been going?
+
+Patient: Hi, Doctor. Overall, pretty good. I've been checking my blood sugars like you asked. They're mostly in the 130 to 160 range fasting, but sometimes they spike to about 200 after meals.
+
+Doctor: That's a bit higher than we'd like. Have you been taking your medications regularly?
+
+Patient: Yes, I take my Metformin twice a day and my Glipizide in the morning.
+
+Doctor: Good. Any episodes of low blood sugar? Shakiness, sweating, feeling faint?
+
+Patient: Once last week I felt a little shaky before lunch, but I ate something and it went away quickly.
+
+Doctor: Okay. Let me get your vitals. Blood pressure is 142 over 88, heart rate 72, temperature 98.4, and oxygen sat is 98 percent.
+
+Doctor: Your blood pressure is running a bit high today. I see you're already on Lisinopril 10 mg daily for that. Let's increase it to 20 mg daily.
+
+Doctor: For your diabetes, your last A1c was 7.8. I'd like to add Jardiance, that's empagliflozin, 10 mg once daily. Continue the Metformin 1000 mg BID and Glipizide 5 mg every morning.
+
+Patient: Is this new medication expensive?
+
+Doctor: There may be a copay card available. I'll have my nurse check for you. Also, I want to order a comprehensive metabolic panel and a repeat A1c in three months. Please continue monitoring your blood sugars at home and try to keep your carbohydrate intake moderate.
+
+Patient: Okay, I'll do my best.
+
+Doctor: Great. Let's see you back in three months.

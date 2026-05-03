@@ -1,0 +1,33 @@
+Doctor: Hi, what's going on?
+
+Patient: Constipation. I haven't gone in five days. I feel bloated and uncomfortable.
+
+Doctor: Is this new for you?
+
+Patient: I get constipated sometimes but never this long.
+
+Doctor: Any abdominal pain, nausea, vomiting?
+
+Patient: Some cramping. No nausea or vomiting.
+
+Doctor: Any blood in your stool when you last went?
+
+Patient: No.
+
+Doctor: What's your diet like? Fiber? Water intake?
+
+Patient: Honestly, not great. Lots of processed foods. I probably don't drink enough water.
+
+Doctor: Any new medications?
+
+Patient: I started taking an iron supplement a couple weeks ago.
+
+Doctor: That'll do it. Iron supplements are notorious for causing constipation. BP 118/74, HR 68, temp 98.5. Abdomen is mildly distended, diffusely tender, no rebound. Bowel sounds are present but hypoactive.
+
+Doctor: This is functional constipation likely worsened by iron supplementation. I'm prescribing Polyethylene glycol, that's MiraLAX, 17 grams mixed in 8 ounces of water, by mouth once daily. Also Docusate sodium 100 mg by mouth twice daily as a stool softener.
+
+Doctor: Increase your fiber intake to 25-30 grams per day and drink at least 8 glasses of water daily. Walk for 20 minutes a day - activity helps motility.
+
+Doctor: We may need to switch your iron supplement to a better-tolerated form. Come back if this doesn't resolve in a week.
+
+Patient: Thanks, Doc.

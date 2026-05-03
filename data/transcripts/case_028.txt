@@ -1,0 +1,23 @@
+Doctor: Mr. Okafor, I understand you're having some trouble with your breathing?
+
+Patient: Yes Doctor. I've been wheezing and coughing for about a week. I also get really short of breath going up stairs. I have COPD and I'm wondering if I'm having a flare-up.
+
+Doctor: Are you still smoking?
+
+Patient: I cut down to about half a pack a day. I know I need to quit.
+
+Doctor: Any change in your sputum?
+
+Patient: Yeah, it's thicker and greenish now. More than usual.
+
+Doctor: Vitals: BP 134/82, HR 88, temp 99.2, O2 sat 91 on room air. That O2 sat is lower than your baseline. Lungs have diffuse wheezing and rhonchi bilaterally with prolonged expiratory phase.
+
+Doctor: This is an acute exacerbation of COPD, ICD-10 J44.1. I'm going to start a Prednisone burst - 40 mg by mouth once daily for five days. Also Azithromycin 500 mg today, then 250 mg daily for four more days, since your sputum suggests a bacterial component.
+
+Doctor: Continue your Tiotropium, that's Spiriva, 18 mcg inhaled once daily. Continue your Albuterol-Ipratropium, that's the DuoNeb, nebulizer as needed.
+
+Doctor: I'm also placing a smoking cessation referral. We should strongly consider starting Varenicline, that's Chantix, to help you quit. Let's discuss that at your next visit.
+
+Doctor: Come back in one week or go to the ER if your breathing gets worse.
+
+Patient: Okay. I'll try harder with the smoking.

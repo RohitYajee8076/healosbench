@@ -1,0 +1,52 @@
+{
+  "chief_complaint": "Chest pain since last night, heavy pressure with radiation to left arm",
+  "vitals": {
+    "bp": "158/94",
+    "hr": 96,
+    "temp_f": 98.6,
+    "spo2": 96
+  },
+  "medications": [
+    {
+      "name": "Aspirin",
+      "dose": "325 mg",
+      "frequency": "once (stat)",
+      "route": "oral (chewable)"
+    },
+    {
+      "name": "Nitroglycerin",
+      "dose": "0.4 mg",
+      "frequency": "PRN",
+      "route": "sublingual"
+    },
+    {
+      "name": "Heparin",
+      "dose": "per protocol",
+      "frequency": "continuous",
+      "route": "IV"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute coronary syndrome",
+      "icd10": "I24.9"
+    },
+    {
+      "description": "Rule out myocardial infarction",
+      "icd10": "I21.9"
+    }
+  ],
+  "plan": [
+    "Stat EKG",
+    "Stat troponin levels",
+    "Aspirin 325 mg chewable now",
+    "Nitroglycerin 0.4 mg sublingual on standby",
+    "Heparin drip IV per protocol",
+    "Admit for observation and further workup",
+    "Cardiology consult"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Admitted for inpatient observation"
+  }
+}

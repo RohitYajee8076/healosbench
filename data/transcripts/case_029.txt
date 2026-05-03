@@ -1,0 +1,29 @@
+Doctor: What's the problem today?
+
+Patient: I have a really bad headache and my neck is stiff. I've also been throwing up.
+
+Doctor: When did this start?
+
+Patient: Last night. The headache is the worst I've ever had. It came on suddenly.
+
+Doctor: Any fever?
+
+Patient: I feel really hot.
+
+Doctor: Any rash? Sensitivity to light?
+
+Patient: Light hurts my eyes. No rash that I've noticed.
+
+Doctor: This is very concerning. Vitals: BP 142/88, HR 104, temp 102.8, SpO2 98. You have nuchal rigidity on exam. Kernig sign is positive. I see no rash.
+
+Doctor: I'm concerned about meningitis. We need to act fast. I'm ordering a stat CT head, and if that's clear, we'll proceed with a lumbar puncture. Blood cultures times two.
+
+Doctor: I'm starting empiric antibiotics now - Ceftriaxone 2 grams IV and Vancomycin 1 gram IV. Also Dexamethasone 0.15 mg/kg IV before or with the first dose of antibiotics.
+
+Doctor: Acetaminophen 1000 mg IV for the fever.
+
+Doctor: You're being admitted to the ICU. This is suspected bacterial meningitis, ICD-10 G00.9.
+
+Patient: Am I going to be okay?
+
+Doctor: We're doing everything we can. Early antibiotics make a big difference, and we got them started right away.

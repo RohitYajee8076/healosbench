@@ -1,0 +1,33 @@
+{
+  "chief_complaint": "Insomnia and depressed mood for approximately three months with loss of interest, weight loss, low energy, and poor concentration",
+  "vitals": {
+    "bp": "118/74",
+    "hr": 64,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Escitalopram (Lexapro)",
+      "dose": "10 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Major depressive disorder, moderate",
+      "icd10": "F32.1"
+    }
+  ],
+  "plan": [
+    "Start Escitalopram 10 mg daily",
+    "Referral to counselor",
+    "Call office if any thoughts of self-harm develop",
+    "Allow 2-4 weeks for medication effect"
+  ],
+  "follow_up": {
+    "interval_days": 21,
+    "reason": "Assess response to antidepressant"
+  }
+}

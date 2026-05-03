@@ -1,0 +1,25 @@
+Doctor: Ms. Nguyen, how are you today? I see this is a follow-up for your asthma.
+
+Patient: It's been okay, but I've been needing my rescue inhaler more often. Maybe four or five times a week now.
+
+Doctor: Are you using your maintenance inhaler?
+
+Patient: I have the Advair, the fluticasone-salmeterol, 250/50. I try to use it twice a day but sometimes I forget the evening dose.
+
+Doctor: Any nighttime symptoms?
+
+Patient: I wake up coughing maybe once a week.
+
+Doctor: Triggers?
+
+Patient: Dust and cold air mainly.
+
+Doctor: Vitals: BP 110/68, HR 74, temp 98.4, SpO2 97. Lungs have mild expiratory wheezing bilaterally. Peak flow is 75 percent of predicted.
+
+Doctor: Your asthma is not well controlled. You're in the moderate persistent category. It's really important to take your Advair 250/50 twice daily consistently - morning and evening. Don't skip doses.
+
+Doctor: I'm also going to add Montelukast, that's Singulair, 10 mg by mouth at bedtime. Continue using your Albuterol, brand name ProAir, 2 puffs inhaled as needed for rescue.
+
+Doctor: Let's also check an eosinophil count. Come back in one month and we'll see if adding the Montelukast and being consistent with the Advair has helped. If not, we may need to step up therapy.
+
+Patient: Okay, I'll try to be better about taking it.

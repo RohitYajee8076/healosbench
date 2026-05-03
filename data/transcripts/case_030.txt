@@ -1,0 +1,23 @@
+Doctor: Hi. Sore throat?
+
+Patient: Yeah. Hurts to swallow.
+
+Doctor: How long?
+
+Patient: Three days.
+
+Doctor: Fever?
+
+Patient: No.
+
+Doctor: Cough, runny nose?
+
+Patient: Runny nose and a cough, yeah.
+
+Doctor: BP 116/72, HR 70, temp 98.4. Throat is mildly erythematous, no exudate. No lymphadenopathy. Rapid strep is negative.
+
+Doctor: This is a viral upper respiratory infection. No antibiotics needed. Symptomatic treatment only. Throat lozenges and warm salt water gargles. Push fluids.
+
+Doctor: No follow-up needed unless symptoms worsen or last more than ten days.
+
+Patient: Okay. Thanks.

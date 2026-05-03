@@ -1,0 +1,35 @@
+Doctor: What brings you in today, Mr. Chen?
+
+Patient: I've been having really bad chest pain since last night.
+
+Doctor: Tell me more about the pain. Where exactly is it? What does it feel like?
+
+Patient: It's right here in the center of my chest. It feels like a heavy pressure, like someone is sitting on my chest. It comes and goes, but it was really bad last night.
+
+Doctor: Does it radiate anywhere? To your arm, jaw, or back?
+
+Patient: Yeah, I felt it going into my left arm a bit.
+
+Doctor: On a scale of 1 to 10, how bad is it right now?
+
+Patient: Right now it's about a 4. Last night it was an 8.
+
+Doctor: Any shortness of breath, nausea, or sweating?
+
+Patient: I did feel nauseous last night, and I was sweating a lot.
+
+Doctor: Do you have any history of heart disease? High cholesterol? Smoking?
+
+Patient: My dad had a heart attack at 55. I have high cholesterol. I don't smoke.
+
+Doctor: Alright, this is concerning. Let me get your vitals immediately. Blood pressure is 158 over 94, heart rate 96, temp 98.6, oxygen sat 96. I'm going to order a stat EKG and troponin levels.
+
+Doctor: We're going to give you Aspirin 325 mg chewable right now, and put Nitroglycerin 0.4 mg sublingual on standby if the pain worsens. I'm also starting you on a Heparin drip IV per protocol.
+
+Doctor: Based on your presentation - chest pain with radiation, diaphoresis, nausea, family history, and risk factors - I'm concerned about acute coronary syndrome, ICD-10 I24.9. We need to rule out myocardial infarction, ICD-10 I21.9.
+
+Doctor: I'm going to admit you for observation and further workup. Cardiology consult is being placed now.
+
+Patient: Am I having a heart attack?
+
+Doctor: We need to run the tests to know for sure, but we're going to take very good care of you. We're treating this as a cardiac emergency.

@@ -1,0 +1,63 @@
+{
+  "chief_complaint": "Non-healing cut on bottom of left foot for one week, now appears infected",
+  "vitals": {
+    "bp": "144/88",
+    "hr": 82,
+    "temp_f": 100.4,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Amoxicillin-clavulanate",
+      "dose": "875/125 mg",
+      "frequency": "BID",
+      "route": "oral"
+    },
+    {
+      "name": "Silver sulfadiazine (Silvadene) 1% cream",
+      "dose": "1%",
+      "frequency": "daily",
+      "route": "topical"
+    },
+    {
+      "name": "Insulin glargine (Lantus)",
+      "dose": "30 units",
+      "frequency": "daily at bedtime",
+      "route": "subcutaneous"
+    },
+    {
+      "name": "Insulin lispro (Humalog)",
+      "dose": "sliding scale",
+      "frequency": "before meals",
+      "route": "subcutaneous"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Diabetic foot ulcer, left",
+      "icd10": "L97.529"
+    },
+    {
+      "description": "Cellulitis of left foot",
+      "icd10": "L03.116"
+    },
+    {
+      "description": "Type 2 diabetes mellitus, poorly controlled",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Wound debridement performed today",
+    "Amoxicillin-clavulanate 875/125 mg BID for 14 days",
+    "Silver sulfadiazine 1% cream to wound daily with gauze",
+    "Strict non-weight-bearing on left foot",
+    "Referral to wound care clinic for twice-weekly dressing changes",
+    "Tighten insulin sliding scale",
+    "Check blood sugars before every meal and at bedtime",
+    "ER if redness spreads, streaking, or worsening fever"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Reassess wound healing and infection response to antibiotics"
+  }
+}

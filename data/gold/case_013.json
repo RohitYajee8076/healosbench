@@ -1,0 +1,27 @@
+{
+  "chief_complaint": "Fatigue for two months, weight gain, cold intolerance, hair loss, dry skin",
+  "vitals": {
+    "bp": "108/68",
+    "hr": 58,
+    "temp_f": 97.6,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Suspected hypothyroidism",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Order TSH and free T4",
+    "Order CBC and iron studies",
+    "Order basic metabolic panel",
+    "Nurse to call with lab results in 2-3 days",
+    "Will start Levothyroxine if hypothyroidism confirmed"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Review lab results and discuss treatment"
+  }
+}

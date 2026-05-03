@@ -1,0 +1,27 @@
+Doctor: Hello, Mrs. Yamamoto. What's going on today?
+
+Patient: I've had this burning pain in my chest, right behind the breastbone, for about a week. It's worse after eating and when I lie down at night. Sometimes I taste acid in the back of my throat.
+
+Doctor: Any difficulty swallowing?
+
+Patient: No.
+
+Doctor: Any weight loss, vomiting, or blood in your stool?
+
+Patient: None of those.
+
+Doctor: Are you taking any NSAIDs regularly?
+
+Patient: I take Advil, that's ibuprofen, a couple times a week for my knee.
+
+Doctor: Let me check you. BP 124/76, HR 70, temp 98.5, SpO2 99. Abdomen is soft, nontender. No epigastric mass.
+
+Doctor: This sounds like gastroesophageal reflux disease, GERD, ICD-10 K21.0. I'm going to prescribe Pantoprazole 40 mg by mouth once daily, 30 minutes before breakfast, for eight weeks.
+
+Doctor: I also want you to stop the ibuprofen. Switch to Acetaminophen 500 mg by mouth as needed for your knee pain instead.
+
+Doctor: Lifestyle changes: avoid eating within three hours of bedtime, elevate the head of your bed, reduce spicy and acidic foods, limit coffee and alcohol. Lose weight if possible.
+
+Doctor: If symptoms don't improve in four weeks, or you develop difficulty swallowing or unintentional weight loss, come back and we'll consider an upper endoscopy.
+
+Doctor: Follow up in eight weeks.

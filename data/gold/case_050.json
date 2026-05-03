@@ -1,0 +1,45 @@
+{
+  "chief_complaint": "Excessive thirst, frequent urination, increased hunger, unintentional weight loss of 15 pounds over two months, and blurry vision",
+  "vitals": {
+    "bp": "118/74",
+    "hr": 82,
+    "temp_f": 98.6,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Insulin glargine (Lantus)",
+      "dose": "10 units",
+      "frequency": "daily at bedtime",
+      "route": "subcutaneous"
+    },
+    {
+      "name": "Insulin lispro (Humalog)",
+      "dose": "4 units",
+      "frequency": "before each meal (TID)",
+      "route": "subcutaneous"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "New-onset diabetes mellitus, type to be determined (rule out type 1 vs LADA vs type 2)",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Stat hemoglobin A1c",
+    "Complete metabolic panel",
+    "Urinalysis to check for ketones",
+    "C-peptide level",
+    "Consider GAD antibodies to differentiate diabetes type",
+    "Start Insulin glargine 10 units subcutaneous at bedtime",
+    "Start Insulin lispro 4 units subcutaneous before each meal",
+    "Diabetes education with nurse including insulin pen and glucometer training",
+    "Check blood sugar 4 times daily: fasting, before lunch, before dinner, bedtime",
+    "Go to ER if nausea, vomiting, abdominal pain, or rapid breathing develop"
+  ],
+  "follow_up": {
+    "interval_days": 3,
+    "reason": "Review lab results, determine diabetes type, and adjust insulin doses"
+  }
+}

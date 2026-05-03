@@ -1,0 +1,35 @@
+{
+  "chief_complaint": "Changing mole on upper back, getting bigger and darker over 2-3 months",
+  "vitals": {
+    "bp": null,
+    "hr": null,
+    "temp_f": null,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Mupirocin 2% ointment",
+      "dose": "2%",
+      "frequency": "TID",
+      "route": "topical"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Suspicious pigmented lesion, rule out melanoma",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Punch biopsy performed and sent to pathology",
+    "Keep biopsy site clean and dry",
+    "Apply Mupirocin 2% ointment TID for 5 days",
+    "Cover with bandage",
+    "Office will call with pathology results",
+    "Referral to dermatologic surgeon if melanoma confirmed"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Discuss pathology results and next steps"
+  }
+}

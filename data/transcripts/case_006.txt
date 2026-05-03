@@ -1,0 +1,31 @@
+Doctor: Ms. Patel, how are you doing today?
+
+Patient: Not great, Doctor. I've been feeling really anxious for the past few months. It's getting to the point where I can't sleep at night and I'm having trouble concentrating at work.
+
+Doctor: I'm sorry to hear that. Can you tell me more about what you're experiencing?
+
+Patient: My heart races for no reason, I feel tense all the time, and I worry about everything. Small things that shouldn't bother me make me feel panicky. I've also been having stomach issues - nausea, some diarrhea.
+
+Doctor: How long has this been going on?
+
+Patient: Probably about four months now. It started after I changed jobs.
+
+Doctor: Any history of anxiety or depression? Any family history?
+
+Patient: My mom has anxiety. I was on medication for it briefly in college but stopped.
+
+Doctor: Have you had any thoughts of hurting yourself or others?
+
+Patient: No, nothing like that.
+
+Doctor: Okay. Let me check your vitals. Blood pressure 124 over 78, heart rate 88, temp 98.5, oxygen saturation 99.
+
+Doctor: Your physical exam is otherwise unremarkable. I'm going to order a TSH to rule out thyroid issues as a contributing factor.
+
+Doctor: I'd like to start you on Sertraline, that's Zoloft, 25 mg by mouth once daily. We'll increase to 50 mg after one week if you tolerate it well. I'd also like to refer you to a therapist for cognitive behavioral therapy.
+
+Doctor: For the short term, if you have severe anxiety episodes, I'll prescribe Hydroxyzine 25 mg by mouth as needed, up to three times a day.
+
+Patient: Is the Zoloft going to make me feel weird?
+
+Doctor: Some people experience mild side effects the first week or two - nausea, headache, or drowsiness. These usually resolve. Don't stop it abruptly. Let me see you back in four weeks to check how you're doing.

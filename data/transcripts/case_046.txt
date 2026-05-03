@@ -1,0 +1,29 @@
+Doctor: Hello, Ms. Adams. I see you're here because of some swelling in your legs and fatigue?
+
+Patient: Yes, Doctor. Both my legs have been swollen for about three weeks, especially the lower legs and ankles. I'm also very tired and I've noticed my urine has been frothy. I actually went to urgent care last week and they did a urine test that showed a lot of protein.
+
+Doctor: That's important information. Any recent illness, new medications, or changes?
+
+Patient: Nothing new. I do take Ibuprofen regularly for my back, about 600 mg two or three times a day.
+
+Doctor: How long have you been taking the Ibuprofen that frequently?
+
+Patient: A few months now.
+
+Doctor: Vitals: BP 146/92, HR 78, temp 98.4, SpO2 98. On exam, I see 3+ pitting edema in both lower extremities, extending to the mid-shins. Lungs are clear.
+
+Doctor: The combination of edema, proteinuria, hypertension, and fatigue is concerning. I'm worried about kidney disease, possibly related to your chronic NSAID use. I need to order stat labs: BMP including creatinine and BUN, a complete urinalysis with microscopy, urine protein-to-creatinine ratio, albumin level, and a renal ultrasound.
+
+Doctor: I need you to stop the Ibuprofen immediately. For your back pain, switch to Acetaminophen 500 mg by mouth three times daily.
+
+Doctor: I'm going to start Furosemide 20 mg by mouth once daily for the edema. Also Amlodipine 5 mg by mouth daily for the blood pressure.
+
+Doctor: I'm making an urgent nephrology referral. They may need to do a kidney biopsy depending on the results. We should hear from them within a few days.
+
+Doctor: Diagnoses: nephrotic syndrome suspected, ICD-10 N04.9, and NSAID-induced nephropathy, ICD-10 N14.0.
+
+Doctor: Follow up with me in one week, but see nephrology as soon as they can get you in.
+
+Patient: I had no idea the Ibuprofen could do this.
+
+Doctor: Chronic NSAID use can definitely affect the kidneys. Let's get this worked up and treated.

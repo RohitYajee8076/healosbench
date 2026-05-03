@@ -1,0 +1,35 @@
+Doctor: Come on in, Mrs. Anderson. So, you called about some trouble sleeping?
+
+Patient: Yeah, well, it's not just sleep really. I mean, I guess it started with the sleep, but now I just feel, I don't know, kind of down about everything. Like I don't enjoy things anymore. I used to love gardening and cooking, but now I just... don't care.
+
+Doctor: How long has this been going on?
+
+Patient: Probably about three months. Maybe longer. My husband noticed it before I did, honestly. He said I've been withdrawn and irritable.
+
+Doctor: I'm sorry you're going through this. Have you had any changes in your appetite?
+
+Patient: I've been eating less. Lost about eight pounds.
+
+Doctor: How about your energy level?
+
+Patient: Very low. I drag myself through the day.
+
+Doctor: Any difficulty concentrating?
+
+Patient: Yes, I can't focus at all. I read the same page three times.
+
+Doctor: Have you had any thoughts of hurting yourself or not wanting to be alive?
+
+Patient: No. I just feel... flat. Empty.
+
+Doctor: Thank you for sharing all of that. Let me just get your vitals for completeness. Blood pressure is 118/74, heart rate 64, temp 98.5, O2 sat 99.
+
+Doctor: Based on what you're describing - depressed mood, loss of interest, sleep disturbance, decreased appetite, low energy, and poor concentration lasting over two weeks - this is consistent with major depressive disorder, ICD-10 F32.1, moderate severity.
+
+Doctor: I'd like to start you on Escitalopram, that's the generic for Lexapro, 10 mg by mouth once daily. It takes about two to four weeks to see the full effect, so please be patient with it. I'm also going to refer you to a counselor.
+
+Doctor: Please call us if you develop any thoughts of self-harm. I want to see you back in three weeks.
+
+Patient: Okay. I hope this helps.
+
+Doctor: I believe it will. We're going to get you feeling better.

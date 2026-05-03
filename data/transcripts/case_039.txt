@@ -1,0 +1,25 @@
+Doctor: Mr. Lee, I understand you have some concerns about a lump you found?
+
+Patient: Yes, I found a lump in my neck about two weeks ago. Right here on the right side. It doesn't hurt but it worries me.
+
+Doctor: Has it changed in size?
+
+Patient: I think it might have gotten a little bigger.
+
+Doctor: Any fever, night sweats, weight loss?
+
+Patient: No fever. But now that you mention it, I have lost maybe five pounds without trying. No night sweats.
+
+Doctor: Any sore throat, dental issues, recent illness?
+
+Patient: No.
+
+Doctor: Let me examine you. I feel a 2.5 centimeter, firm, non-tender, mobile lymph node in the right anterior cervical chain. No other lymphadenopathy. No hepatosplenomegaly. Vitals: BP 122/78, HR 74, temp 98.6, SpO2 99.
+
+Doctor: Given the size, the firmness, and the unexplained weight loss, I want to work this up promptly. I'm ordering a CBC with differential, LDH, a comprehensive metabolic panel, and a CT of the neck with contrast. Depending on results, we may need a fine needle aspiration or excisional biopsy.
+
+Doctor: I don't want to alarm you, but we need to rule out lymphoma and other causes. Most neck lumps turn out to be benign, but we should be thorough.
+
+Doctor: No medications today. Let's get these tests done this week and follow up in one week to review results.
+
+Patient: Thank you for taking this seriously.

@@ -1,0 +1,13 @@
+Patient: Doctor, I can't stop coughing and I feel terrible.
+
+Doctor: When did this start?
+
+Patient: About five days ago. I also have a runny nose, body aches, and I've been running a fever on and off.
+
+Doctor: Let me check you. BP 112/70, HR 84, temp 101.4, O2 sat 97. Lungs are clear. Throat is a bit red but no exudate. Nasal turbinates are edematous.
+
+Doctor: Your flu test is positive for influenza A. Since it's been five days, we're outside the window where Tamiflu, that's oseltamivir, is most effective, but given your symptoms I'm still going to prescribe it. Oseltamivir 75 mg by mouth twice daily for five days.
+
+Doctor: Also take Acetaminophen, you might know it as Tylenol, 500 mg by mouth every six hours as needed for fever and aches. Push fluids, rest, and stay home until you're fever-free for 24 hours.
+
+Doctor: No follow-up needed unless you develop breathing difficulty or symptoms aren't improving after a week.

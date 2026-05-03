@@ -1,0 +1,17 @@
+Doctor: What's the matter today?
+
+Patient: Ear pain, right side. My kid had an ear infection last week and now I think I have one too.
+
+Doctor: How long?
+
+Patient: Two days. It's throbbing.
+
+Doctor: Any drainage, hearing changes, fever?
+
+Patient: My hearing feels muffled on that side. No drainage. Mild fever.
+
+Doctor: BP 120/78, HR 76, temp 100.2, SpO2 99. Right tympanic membrane is erythematous and bulging. Left ear is normal.
+
+Doctor: You have acute otitis media on the right, ICD-10 H66.91. Amoxicillin-clavulanate, that's Augmentin, 875/125 mg by mouth twice daily for ten days. Ibuprofen 200 mg every six hours for pain as needed.
+
+Doctor: Come back if not better in 72 hours.

@@ -1,0 +1,23 @@
+Doctor: Good afternoon, Mr. Kowalski. This is your hypertension follow-up, correct?
+
+Patient: That's right, Doc. I've been taking my blood pressure at home like you asked. It's been running around 145 over 90 most mornings.
+
+Doctor: That's still above our goal. Are you taking your Amlodipine?
+
+Patient: Yes, 5 mg every morning.
+
+Doctor: Any side effects? Swelling in the ankles, headaches?
+
+Patient: A tiny bit of ankle swelling but nothing terrible.
+
+Doctor: Let me check you today. Blood pressure is 148 over 92, heart rate 68, temp 98.6, SpO2 98.
+
+Doctor: Your blood pressure is not adequately controlled on Amlodipine alone. Rather than increasing the dose, I'd like to add a second agent. I'm going to start Hydrochlorothiazide 25 mg by mouth once daily. Continue your Amlodipine 5 mg daily.
+
+Doctor: I also want you to reduce your sodium intake. Try to stay under 2 grams per day. Regular exercise, at least 30 minutes of walking five days a week, would help as well.
+
+Doctor: Let's recheck in six weeks. Continue monitoring at home and keep a log.
+
+Patient: Will the new pill make me go to the bathroom a lot?
+
+Doctor: It's a diuretic, so you may notice increased urination initially. Take it in the morning to avoid nighttime trips. We'll check your potassium level when you come back.

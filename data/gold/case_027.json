@@ -1,0 +1,28 @@
+{
+  "chief_complaint": "Insomnia for six weeks - difficulty falling asleep and early morning awakening",
+  "vitals": {
+    "bp": "122/76",
+    "hr": 68,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Insomnia",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Sleep hygiene counseling: no caffeine after noon, no screens 1 hour before bed",
+    "Consistent sleep and wake times",
+    "Keep bedroom cool and dark",
+    "Consider Melatonin 3 mg at bedtime if no improvement in 2 weeks",
+    "Order routine annual labs: CBC, CMP, lipid panel, TSH",
+    "Mammogram referral"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Annual lab review, or sooner if insomnia not improving"
+  }
+}

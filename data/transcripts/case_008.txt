@@ -1,0 +1,19 @@
+Doctor: Hi there. I see you're here about a rash?
+
+Patient: Yeah, I woke up three days ago with this itchy red rash all over my arms and torso. It's driving me crazy.
+
+Doctor: Did you change any soaps, detergents, or start any new medications recently?
+
+Patient: Now that you mention it, I switched to a new laundry detergent about a week ago.
+
+Doctor: Any fever, joint pain, or difficulty breathing?
+
+Patient: No, just the itch.
+
+Doctor: Let me take a look. I see an erythematous, papular rash distributed over bilateral upper extremities and trunk. No vesicles, no urticaria. Vital signs - I'll just grab a temp and heart rate since this is pretty straightforward. Temp is 98.4, heart rate 72.
+
+Doctor: This looks like allergic contact dermatitis, ICD-10 L23.9. Switch back to your old detergent. I'm prescribing Triamcinolone acetonide 0.1% cream, apply to affected areas twice daily for two weeks. Also take Cetirizine, that's Zyrtec, 10 mg by mouth daily for the itching.
+
+Doctor: It should clear up within a week or two. If it spreads or gets worse, come back.
+
+Patient: Thanks, Doc.

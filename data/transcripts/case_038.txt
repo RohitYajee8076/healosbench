@@ -1,0 +1,19 @@
+Doctor: What's the issue today, Ms. Cooper?
+
+Patient: I have this painful area on my skin, on my left side, along my ribs. It started with tingling a few days ago, and now there are these blistery bumps. It really stings and burns.
+
+Doctor: Let me see. I see a band of grouped vesicles on an erythematous base, following the T6 dermatome on the left side. This does not cross the midline. Very classic presentation.
+
+Doctor: Vitals: BP 134/80, HR 76, temp 99.4.
+
+Doctor: This is herpes zoster, commonly known as shingles, ICD-10 B02.9. Since you're within 72 hours of the rash appearing, I'm starting antiviral therapy. Valacyclovir, that's Valtrex, 1000 mg by mouth three times a day for seven days.
+
+Doctor: For pain, Gabapentin 300 mg by mouth three times a day. Also Acetaminophen 500 mg by mouth every six hours as needed for additional pain relief.
+
+Doctor: Keep the rash covered. Avoid contact with anyone who hasn't had chickenpox or the varicella vaccine, especially pregnant women and immunocompromised individuals.
+
+Doctor: Follow up in one week to check healing. If pain persists after the rash resolves, we may need to manage postherpetic neuralgia.
+
+Patient: I didn't even know I could get shingles. I'm only 55.
+
+Doctor: Anyone who's had chickenpox can develop shingles. After this resolves, we should discuss the Shingrix vaccine to prevent recurrence.

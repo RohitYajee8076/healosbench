@@ -1,0 +1,29 @@
+Doctor: Good morning. What can I help you with?
+
+Patient: Doctor, I've been having these episodes where my heart just starts racing out of nowhere. It happened three times this week. It lasts maybe ten minutes and then stops on its own. I feel lightheaded when it happens.
+
+Doctor: Any chest pain or shortness of breath during the episodes?
+
+Patient: Maybe a little short of breath. No chest pain.
+
+Doctor: Any caffeine intake, stress, or stimulant use?
+
+Patient: I drink about four cups of coffee a day.
+
+Doctor: Any history of heart problems?
+
+Patient: No. I'm 34 and generally healthy.
+
+Doctor: Vitals right now: BP 116/74, HR 72 and regular, temp 98.5, SpO2 99. EKG done today shows normal sinus rhythm, no pre-excitation, normal intervals.
+
+Doctor: Your EKG is normal right now, but we need to catch an episode. I'm ordering a 14-day cardiac event monitor, also known as a Holter monitor. I'll also check a TSH, CBC, and basic metabolic panel.
+
+Doctor: Reduce your caffeine intake to one cup per day or switch to decaf. If you have an episode with chest pain, syncope, or lasting longer than 30 minutes, call 911.
+
+Doctor: Diagnosis today is palpitations, ICD-10 R00.2. We'll determine if there's an arrhythmia once we get the monitor data.
+
+Doctor: Follow up in three weeks after the monitor is returned.
+
+Patient: Could it be serious?
+
+Doctor: Most palpitations in young healthy people are benign, but we want to make sure. The monitor will tell us a lot.

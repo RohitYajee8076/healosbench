@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.next/
+*.db
+*.db-shm
+*.db-wal
+*.tsbuildinfo
+.env
+.turbo/
+CLAUDE.md
+.claude/

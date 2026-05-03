@@ -1,0 +1,13 @@
+Doctor: Tell me what's going on.
+
+Patient: My stomach has been hurting for about a week. It's mostly in the upper part, right here.
+
+Doctor: Is it related to eating?
+
+Patient: It gets worse about an hour after I eat. Also some heartburn at night.
+
+Doctor: Vitals: BP 120/74, HR 76, temp 98.5, SpO2 99. Abdomen is soft, mildly tender in the epigastrium. No rebound or guarding.
+
+Doctor: I suspect gastritis or possibly peptic ulcer disease. I'm starting you on Omeprazole, that's Prilosec, 20 mg by mouth once daily before breakfast. Avoid spicy foods, alcohol, and NSAIDs. If symptoms persist or you have any vomiting blood or black stools, come in right away.
+
+Doctor: Follow up in four weeks. If not better, we'll consider an endoscopy.

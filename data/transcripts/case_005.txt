@@ -1,0 +1,27 @@
+Doctor: Good afternoon. I understand you're having some back pain?
+
+Patient: Yes, I hurt my lower back about a week ago lifting some heavy boxes at work. It's been getting worse.
+
+Doctor: Can you point to where it hurts?
+
+Patient: Right across my lower back, mostly on the left side.
+
+Doctor: Does the pain go down your legs at all?
+
+Patient: Not really, no. Just the lower back.
+
+Doctor: Any numbness, tingling, or weakness in your legs? Any trouble with your bladder or bowels?
+
+Patient: No, nothing like that.
+
+Doctor: Good. Let me examine you. I see some paravertebral muscle spasm on the left. Straight leg raise is negative bilaterally. Reflexes and strength are normal.
+
+Doctor: I didn't take formal vitals today since this is a focused musculoskeletal visit and you were just seen for your physical last week.
+
+Doctor: This appears to be an acute lumbar strain. I'm going to prescribe Cyclobenzaprine 10 mg, take one tablet by mouth three times daily as needed for muscle spasm. Also Ibuprofen 600 mg by mouth TID with food.
+
+Doctor: Apply ice for the first 48 hours, then you can switch to heat. Gentle stretching is fine, but avoid heavy lifting. If the pain doesn't improve in two weeks or you develop leg symptoms, come back sooner.
+
+Patient: Should I take time off work?
+
+Doctor: Light duty for a week would be ideal. I'll write you a note. Follow up in two weeks if not improved.

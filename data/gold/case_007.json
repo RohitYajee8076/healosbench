@@ -1,0 +1,32 @@
+{
+  "chief_complaint": "Dysuria and urinary frequency for three days",
+  "vitals": {
+    "bp": "116/72",
+    "hr": 74,
+    "temp_f": 98.8,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Nitrofurantoin (Macrobid)",
+      "dose": "100 mg",
+      "frequency": "twice daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Uncomplicated urinary tract infection",
+      "icd10": "N39.0"
+    }
+  ],
+  "plan": [
+    "Nitrofurantoin 100 mg twice daily for 5 days",
+    "Increase fluid intake",
+    "Go to ER if symptoms worsen, fever, or flank pain develops"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if symptoms persist after completing antibiotics"
+  }
+}

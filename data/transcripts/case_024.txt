@@ -1,0 +1,19 @@
+Doctor: Hello, what can I do for you today?
+
+Patient: I've got pink eye, I think. My left eye has been red and goopy since yesterday morning.
+
+Doctor: Any pain or changes in your vision?
+
+Patient: No real pain, just itchy and irritated. Vision is fine.
+
+Doctor: Any recent cold or anyone around you with pink eye?
+
+Patient: My daughter had it last week.
+
+Doctor: Let me look. Left eye shows conjunctival injection and mucopurulent discharge. Right eye is clear. Pupils are equal and reactive. Vision is intact.
+
+Doctor: I didn't check vitals since this is a straightforward eye complaint. This is bacterial conjunctivitis, ICD-10 H10.029. I'm prescribing Erythromycin ophthalmic ointment 0.5%, apply a thin ribbon to the affected eye four times daily for seven days.
+
+Doctor: Wash your hands frequently, don't share towels, and avoid touching your other eye. You're contagious until you've been on the antibiotic for 24 hours.
+
+Patient: Thank you.

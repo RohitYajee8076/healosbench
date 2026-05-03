@@ -1,0 +1,41 @@
+{
+  "chief_complaint": "Lower back pain for one week after lifting heavy boxes at work",
+  "vitals": {
+    "bp": null,
+    "hr": null,
+    "temp_f": null,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Cyclobenzaprine",
+      "dose": "10 mg",
+      "frequency": "TID PRN",
+      "route": "oral"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "600 mg",
+      "frequency": "TID",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute lumbar strain",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Cyclobenzaprine 10 mg TID as needed for muscle spasm",
+    "Ibuprofen 600 mg TID with food",
+    "Ice for first 48 hours then switch to heat",
+    "Gentle stretching, avoid heavy lifting",
+    "Light duty work note for one week",
+    "Return sooner if leg symptoms develop"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Reassess if pain not improved"
+  }
+}

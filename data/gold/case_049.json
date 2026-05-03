@@ -1,0 +1,45 @@
+{
+  "chief_complaint": "Seasonal allergy symptoms - sneezing, runny nose, itchy eyes; medication refill",
+  "vitals": {
+    "bp": null,
+    "hr": null,
+    "temp_f": null,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Fluticasone nasal spray (Flonase)",
+      "dose": "2 sprays each nostril",
+      "frequency": "daily",
+      "route": "intranasal"
+    },
+    {
+      "name": "Loratadine (Claritin)",
+      "dose": "10 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Ketotifen eye drops",
+      "dose": "1 drop each eye",
+      "frequency": "twice daily",
+      "route": "ophthalmic"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Allergic rhinitis",
+      "icd10": "J30.1"
+    }
+  ],
+  "plan": [
+    "Renew Fluticasone nasal spray 2 sprays each nostril daily",
+    "Renew Loratadine 10 mg daily",
+    "Add Ketotifen eye drops twice daily if eyes are bothersome",
+    "Continue through allergy season"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

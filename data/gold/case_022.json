@@ -1,0 +1,46 @@
+{
+  "chief_complaint": "Asthma follow-up, increased rescue inhaler use",
+  "vitals": {
+    "bp": "110/68",
+    "hr": 74,
+    "temp_f": 98.4,
+    "spo2": 97
+  },
+  "medications": [
+    {
+      "name": "Fluticasone-salmeterol (Advair)",
+      "dose": "250/50",
+      "frequency": "BID",
+      "route": "inhaled"
+    },
+    {
+      "name": "Montelukast (Singulair)",
+      "dose": "10 mg",
+      "frequency": "daily at bedtime",
+      "route": "oral"
+    },
+    {
+      "name": "Albuterol (ProAir)",
+      "dose": "2 puffs",
+      "frequency": "PRN",
+      "route": "inhaled"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Moderate persistent asthma, not well controlled",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Continue Advair 250/50 BID consistently",
+    "Add Montelukast 10 mg at bedtime",
+    "Continue Albuterol 2 puffs PRN for rescue",
+    "Order eosinophil count",
+    "Consider step-up therapy if not improved"
+  ],
+  "follow_up": {
+    "interval_days": 30,
+    "reason": "Reassess asthma control with added Montelukast"
+  }
+}

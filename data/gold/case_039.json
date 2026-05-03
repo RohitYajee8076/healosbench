@@ -1,0 +1,27 @@
+{
+  "chief_complaint": "Painless lump in right neck for two weeks, possibly enlarging, with unexplained weight loss",
+  "vitals": {
+    "bp": "122/78",
+    "hr": 74,
+    "temp_f": 98.6,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Cervical lymphadenopathy, rule out lymphoma",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Order CBC with differential",
+    "Order LDH",
+    "Order comprehensive metabolic panel",
+    "Order CT neck with contrast",
+    "May need fine needle aspiration or excisional biopsy depending on results"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Review lab and imaging results"
+  }
+}

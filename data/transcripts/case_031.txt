@@ -1,0 +1,25 @@
+Doctor: Mr. Jackson, I see you're here for a gout flare?
+
+Patient: Yes, my big toe on the right is killing me. Woke up at 2 AM with it. Can't even let the bedsheet touch it.
+
+Doctor: Have you had gout before?
+
+Patient: This is my third attack this year.
+
+Doctor: What did you eat or drink recently?
+
+Patient: Had a few beers and some steak at a cookout this weekend.
+
+Doctor: Classic triggers. Let me look. Right first MTP joint is erythematous, swollen, warm, and exquisitely tender. BP is 130/84, HR 78, temp 99.0.
+
+Doctor: This is an acute gout flare, ICD-10 M10.071. I'm prescribing Colchicine 1.2 mg by mouth now, then 0.6 mg one hour later. After that, 0.6 mg twice daily until the flare resolves.
+
+Doctor: Also Indomethacin 50 mg by mouth three times a day with food for five days.
+
+Doctor: Given this is your third attack this year, we should discuss starting Allopurinol for long-term urate-lowering therapy. But we won't start it during the acute flare. Let's check a uric acid level today.
+
+Doctor: Follow up in two weeks to discuss starting Allopurinol. Limit alcohol and purine-rich foods.
+
+Patient: The pain is incredible. Is there anything faster?
+
+Doctor: The Colchicine should start helping within hours. Take it now.

@@ -1,0 +1,40 @@
+{
+  "chief_complaint": "Cough, runny nose, body aches, and fever for five days",
+  "vitals": {
+    "bp": "112/70",
+    "hr": 84,
+    "temp_f": 101.4,
+    "spo2": 97
+  },
+  "medications": [
+    {
+      "name": "Oseltamivir (Tamiflu)",
+      "dose": "75 mg",
+      "frequency": "BID",
+      "route": "oral"
+    },
+    {
+      "name": "Acetaminophen (Tylenol)",
+      "dose": "500 mg",
+      "frequency": "every 6 hours PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Influenza A",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Oseltamivir 75 mg BID for 5 days",
+    "Acetaminophen 500 mg every 6 hours as needed",
+    "Push fluids and rest",
+    "Stay home until fever-free for 24 hours",
+    "Return if breathing difficulty or no improvement after one week"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if symptoms worsen or do not improve"
+  }
+}

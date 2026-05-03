@@ -1,0 +1,42 @@
+{
+  "chief_complaint": "Constipation for five days, bloating and discomfort",
+  "vitals": {
+    "bp": "118/74",
+    "hr": 68,
+    "temp_f": 98.5,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Polyethylene glycol (MiraLAX)",
+      "dose": "17 g",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Docusate sodium",
+      "dose": "100 mg",
+      "frequency": "BID",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Functional constipation, exacerbated by iron supplementation",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Polyethylene glycol 17g in water daily",
+    "Docusate sodium 100 mg BID",
+    "Increase fiber to 25-30 grams per day",
+    "Drink at least 8 glasses of water daily",
+    "Walk 20 minutes daily",
+    "Consider switching iron supplement to better-tolerated form",
+    "Return if not resolved in one week"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if not resolved in one week"
+  }
+}

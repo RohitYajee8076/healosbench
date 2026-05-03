@@ -1,0 +1,29 @@
+Doctor: What brings you in, ma'am?
+
+Patient: I have pain down here, in my lower belly, on the right side. Started about six hours ago.
+
+Doctor: Can you rate the pain on a scale of 1 to 10?
+
+Patient: About a 7. It's sharp and constant.
+
+Doctor: Any nausea, vomiting, fever?
+
+Patient: I threw up once. And I feel a little warm.
+
+Doctor: When was your last menstrual period?
+
+Patient: About two weeks ago. It was normal.
+
+Doctor: Any chance of pregnancy?
+
+Patient: No, I have an IUD.
+
+Doctor: Vitals: BP 118/76, HR 94, temp 100.8, SpO2 99. Abdomen shows tenderness in the right lower quadrant with mild rebound. Rovsing sign is positive. McBurney's point is tender.
+
+Doctor: I'm concerned about appendicitis, ICD-10 K35.80. I'm ordering a stat CT abdomen with contrast and CBC. We'll start IV fluids and give you Morphine 4 mg IV for pain, along with Ondansetron 4 mg IV for nausea.
+
+Doctor: If the CT confirms appendicitis, I'll be calling the surgeon. You'll likely need an appendectomy.
+
+Patient: Will I need surgery today?
+
+Doctor: Possibly, depending on the CT findings. Let's get the scan done first.

@@ -1,0 +1,37 @@
+{
+  "chief_complaint": "Newly diagnosed type 2 diabetes, asymptomatic, fasting glucose 186 and A1c 8.2%",
+  "vitals": {
+    "bp": "138/84",
+    "hr": 74,
+    "temp_f": 98.6,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Metformin",
+      "dose": "500 mg, increase to 1000 mg after 2 weeks",
+      "frequency": "BID",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Type 2 diabetes mellitus, newly diagnosed",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Start Metformin 500 mg BID with meals, increase to 1000 mg BID after 2 weeks",
+    "Prescribe glucometer and test strips",
+    "Check fasting blood sugar every morning and keep log",
+    "Referral to registered dietitian",
+    "Exercise 30 minutes most days",
+    "Weight loss goal of 5-10% body weight",
+    "Order urine microalbumin and lipid panel",
+    "Referral for diabetic eye exam"
+  ],
+  "follow_up": {
+    "interval_days": 30,
+    "reason": "Check adjustment to Metformin and blood sugar trends"
+  }
+}

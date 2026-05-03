@@ -1,0 +1,17 @@
+Doctor: Hi there. What can I do for you today?
+
+Patient: I got stung by a bee about an hour ago on my left forearm. The area around it is red and swollen, about the size of a quarter. I'm worried because my brother is allergic to bees.
+
+Doctor: Are you having any difficulty breathing? Swelling of your lips or tongue? Hives anywhere else? Dizziness?
+
+Patient: No, none of that. Just the local swelling and it stings.
+
+Doctor: Good. Let me check you quickly. Vitals are normal - BP 118/72, HR 70, temp 98.5, SpO2 100. I see a localized area of erythema and edema around the sting site on the left forearm, approximately 3 cm in diameter. No urticaria elsewhere. No angioedema. Lungs are clear.
+
+Doctor: This is a local reaction to an insect sting. No signs of anaphylaxis.
+
+Doctor: Apply ice to the area for 15 minutes at a time. Take Diphenhydramine, that's Benadryl, 25 mg by mouth every six hours as needed for itching. Hydrocortisone cream 1% applied to the sting site twice daily for a few days.
+
+Doctor: If you develop hives, throat swelling, difficulty breathing, or feel faint, call 911 immediately. Given your family history, consider getting allergy testing. No follow-up needed for the sting itself.
+
+Patient: Thanks for seeing me so quickly.

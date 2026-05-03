@@ -1,0 +1,43 @@
+Doctor: Good morning, Ms. Wallace. So, tell me, I know we spoke on the phone, but walk me through everything that's been going on.
+
+Patient: Okay, so, it started about, I don't know, maybe two months ago. I started noticing that I was really thirsty all the time. Like, I'm drinking water constantly and I still feel parched. And I'm going to the bathroom all the time too. My husband joked that I'm living in the bathroom.
+
+Doctor: How often are you urinating?
+
+Patient: Oh gosh, maybe every hour during the day. And I'm getting up three or four times at night to go. It's really disrupting my sleep.
+
+Doctor: Any weight changes?
+
+Patient: Yes! I've lost about fifteen pounds in the last two months and I haven't been trying. If anything, I've been eating more than usual. I'm starving all the time.
+
+Doctor: So you're eating more but losing weight. Increased thirst, increased urination, increased hunger, and weight loss. Any blurry vision?
+
+Patient: Actually, yes. I noticed my vision has been a little blurry the past couple weeks. I thought I just needed new glasses.
+
+Doctor: Any family history of diabetes?
+
+Patient: My grandmother had it. Type 2, I think.
+
+Doctor: Okay. Let me get your vitals. Blood pressure is 118 over 74, heart rate is 82, temperature 98.6, oxygen saturation 99 percent. Your BMI today is 24.
+
+Doctor: I'm quite concerned about diabetes. The classic triad of polydipsia, polyuria, and polyphagia with weight loss and blurry vision - we need to check this right away. I'm going to do a fingerstick glucose now.
+
+Doctor: Your fingerstick glucose is 324 mg/dL. That's very high. I'm also ordering a stat hemoglobin A1c, a complete metabolic panel, urinalysis to check for ketones, and a c-peptide level.
+
+Patient: 324? Is that dangerous?
+
+Doctor: It's significantly elevated, yes. Normal fasting is under 100. Given your age of 31, the weight loss, and the severity, I want to make sure this isn't type 1 diabetes or LADA - that's latent autoimmune diabetes of adults. The c-peptide and possibly GAD antibodies will help us differentiate.
+
+Doctor: I'm not going to start you on oral medication today because I want to confirm the type first. However, given how high your sugar is, I am going to start you on insulin today to bring it down safely. Insulin glargine, that's Lantus, 10 units subcutaneous injection at bedtime. I'll also give you Insulin lispro, that's Humalog, 4 units subcutaneous before each meal.
+
+Doctor: My nurse will teach you how to use the insulin pens and the glucometer before you leave today. Check your blood sugar four times daily - fasting, before lunch, before dinner, and at bedtime.
+
+Doctor: I need to see you back in three days to review the lab results and adjust the insulin doses. If you develop nausea, vomiting, abdominal pain, or rapid breathing, go to the emergency room immediately - those could be signs of diabetic ketoacidosis.
+
+Patient: This is really scary. I wasn't expecting diabetes.
+
+Doctor: I understand this is overwhelming. Let's take it one step at a time. The most important thing right now is getting your blood sugar controlled and figuring out exactly what type of diabetes this is. We'll have a much clearer picture after the labs come back.
+
+Patient: Okay. Thank you for explaining everything.
+
+Doctor: Of course. My nurse will spend some time with you now for the diabetes education. Don't hesitate to call our office if you have any questions or concerns before your follow-up.

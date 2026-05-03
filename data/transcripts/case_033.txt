@@ -1,0 +1,35 @@
+Doctor: Hi there. I see you're a new patient. What's going on?
+
+Patient: I've had this weird tingling feeling in my hands and my vision got blurry for a few days last month. And now my left leg feels weak. It comes and goes.
+
+Doctor: How old are you?
+
+Patient: I'm 28.
+
+Doctor: When did the vision issue happen?
+
+Patient: About three weeks ago. It lasted maybe four days and then got better on its own.
+
+Doctor: And the tingling in your hands?
+
+Patient: That started about a week ago. Both hands, mostly the fingertips.
+
+Doctor: The leg weakness?
+
+Patient: The past couple of days.
+
+Doctor: Any bladder issues? Fatigue?
+
+Patient: I've been very fatigued. And now that you mention it, I did have an episode where I had to rush to the bathroom urgently.
+
+Doctor: Let me examine you. Vitals: BP 114/72, HR 76, temp 98.4, SpO2 99. On neurological exam, I'm finding hyperreflexia in the left lower extremity, decreased vibration sense in both hands, and a positive Babinski sign on the left.
+
+Doctor: Given your age, the pattern of symptoms disseminated in time and space - the visual episode, the tingling, the leg weakness - I'm concerned about multiple sclerosis. I'm going to order an MRI of the brain and cervical spine with and without contrast urgently. Also visual evoked potentials and basic labs including B12 level.
+
+Doctor: I'm not starting any treatment today until we confirm the diagnosis. I'm going to refer you to a neurologist. Please schedule with them as soon as possible.
+
+Doctor: If the leg weakness progresses or you develop severe visual changes or can't urinate, go to the ER immediately.
+
+Patient: Multiple sclerosis? That's... is that what it really is?
+
+Doctor: We don't know yet. The MRI will give us much more information. Let's not jump to conclusions, but we need to investigate this thoroughly and quickly.

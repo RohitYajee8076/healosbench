@@ -1,0 +1,41 @@
+{
+  "chief_complaint": "Right lower abdominal pain for six hours, sharp and constant, 7/10 severity",
+  "vitals": {
+    "bp": "118/76",
+    "hr": 94,
+    "temp_f": 100.8,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Morphine",
+      "dose": "4 mg",
+      "frequency": "once (stat)",
+      "route": "IV"
+    },
+    {
+      "name": "Ondansetron",
+      "dose": "4 mg",
+      "frequency": "once (stat)",
+      "route": "IV"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Suspected appendicitis",
+      "icd10": "K35.80"
+    }
+  ],
+  "plan": [
+    "Stat CT abdomen with contrast",
+    "CBC",
+    "IV fluids",
+    "Morphine 4 mg IV for pain",
+    "Ondansetron 4 mg IV for nausea",
+    "Surgical consult if CT confirms appendicitis"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Pending CT results and possible surgical intervention"
+  }
+}

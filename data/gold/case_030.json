@@ -1,0 +1,27 @@
+{
+  "chief_complaint": "Sore throat for three days, painful swallowing",
+  "vitals": {
+    "bp": "116/72",
+    "hr": 70,
+    "temp_f": 98.4,
+    "spo2": null
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Viral upper respiratory infection",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Symptomatic treatment only, no antibiotics",
+    "Throat lozenges",
+    "Warm salt water gargles",
+    "Push fluids",
+    "Return if symptoms worsen or last more than 10 days"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

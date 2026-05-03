@@ -1,0 +1,17 @@
+Doctor: What's going on today?
+
+Patient: It burns when I pee, and I've been going to the bathroom like every thirty minutes.
+
+Doctor: How long has this been going on?
+
+Patient: About three days.
+
+Doctor: Any blood in the urine? Fever? Back pain?
+
+Patient: No blood that I've noticed. No fever. No back pain.
+
+Doctor: BP is 116/72, heart rate 74, temp 98.8, O2 sat 99. Urinalysis shows positive leukocyte esterase, positive nitrites, trace blood. This is consistent with an uncomplicated urinary tract infection, ICD-10 N39.0.
+
+Doctor: I'm prescribing Nitrofurantoin, also known as Macrobid, 100 mg by mouth twice daily for five days. Drink plenty of water. If symptoms worsen or you develop fever or flank pain, go to the emergency room.
+
+Doctor: No follow-up needed unless symptoms persist after finishing the antibiotics.

@@ -1,0 +1,35 @@
+{
+  "chief_complaint": "ADHD follow-up, medication side effects including insomnia and weight loss",
+  "vitals": {
+    "bp": "128/82",
+    "hr": 86,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Adderall XR (amphetamine-dextroamphetamine)",
+      "dose": "15 mg",
+      "frequency": "daily (morning)",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Attention deficit hyperactivity disorder (ADHD)",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Decrease Adderall XR from 20 mg to 15 mg daily",
+    "Take medication before 8 AM",
+    "Sleep hygiene counseling",
+    "Consider Melatonin 3 mg at bedtime if insomnia persists",
+    "Eat regular meals, set reminders if needed",
+    "Monitor heart rate"
+  ],
+  "follow_up": {
+    "interval_days": 30,
+    "reason": "Reassess side effects and ADHD symptom control on lower dose"
+  }
+}

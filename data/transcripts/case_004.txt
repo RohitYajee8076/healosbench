@@ -1,0 +1,25 @@
+Doctor: Hi, what can I help you with today?
+
+Patient: I've had a terrible headache for two days. Nothing seems to help.
+
+Doctor: Where is the headache located?
+
+Patient: Mostly on the right side. It's throbbing.
+
+Doctor: Any nausea, vomiting, sensitivity to light or sound?
+
+Patient: Yes, light really bothers me, and I felt nauseous this morning.
+
+Doctor: Have you had headaches like this before?
+
+Patient: I get them maybe once or twice a month, but this one is worse than usual.
+
+Doctor: Vitals today: BP 118/76, heart rate 68, temp 98.2, O2 sat 99 percent. Neurological exam is normal. No focal deficits.
+
+Doctor: This sounds consistent with a migraine without aura. I'm prescribing Sumatriptan 50 mg, take one tablet by mouth at onset of migraine, may repeat once after two hours if needed. No more than 200 mg in 24 hours.
+
+Doctor: For prevention, since you're getting these frequently, let's start Topiramate 25 mg by mouth at bedtime, and we'll titrate up.
+
+Doctor: Keep a headache diary. Avoid known triggers. Come back in one month so we can see how the preventive is working.
+
+Patient: Thank you, Doctor.

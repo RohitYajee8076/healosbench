@@ -1,0 +1,34 @@
+{
+  "chief_complaint": "Red, goopy left eye since yesterday, itchy and irritated",
+  "vitals": {
+    "bp": null,
+    "hr": null,
+    "temp_f": null,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Erythromycin ophthalmic ointment",
+      "dose": "0.5%",
+      "frequency": "four times daily",
+      "route": "ophthalmic"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Bacterial conjunctivitis",
+      "icd10": "H10.029"
+    }
+  ],
+  "plan": [
+    "Erythromycin ophthalmic ointment 0.5% to affected eye four times daily for 7 days",
+    "Frequent handwashing",
+    "Do not share towels",
+    "Avoid touching other eye",
+    "Contagious until 24 hours on antibiotic"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

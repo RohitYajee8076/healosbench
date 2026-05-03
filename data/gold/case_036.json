@@ -1,0 +1,33 @@
+{
+  "chief_complaint": "Right hand numbness in thumb, index, and middle fingers, worse at night, for several months",
+  "vitals": {
+    "bp": "120/76",
+    "hr": 70,
+    "temp_f": null,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Naproxen",
+      "dose": "220 mg",
+      "frequency": "twice daily PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Carpal tunnel syndrome, right",
+      "icd10": "G56.00"
+    }
+  ],
+  "plan": [
+    "Wrist splint to wear at night",
+    "Naproxen 220 mg twice daily as needed",
+    "Ergonomic workstation modifications",
+    "Consider nerve conduction studies and cortisone injection if no improvement"
+  ],
+  "follow_up": {
+    "interval_days": 42,
+    "reason": "Reassess carpal tunnel symptoms"
+  }
+}

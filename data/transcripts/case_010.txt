@@ -1,0 +1,25 @@
+Doctor: Mrs. Johnson, I see you're here because you've been short of breath.
+
+Patient: Yes, it's been getting worse over the past couple weeks. I can barely walk to the mailbox without getting winded. And I've been coughing, especially at night.
+
+Doctor: Do you sleep flat or do you prop yourself up?
+
+Patient: I've been using two pillows because lying flat makes me feel like I'm drowning.
+
+Doctor: Any swelling in your legs or ankles?
+
+Patient: Yes, my ankles are really puffy, especially by the end of the day.
+
+Doctor: I see from your chart you have a history of congestive heart failure. Are you taking your medications?
+
+Patient: I take the Lasix and the Carvedilol, but I ran out of my Lisinopril about two weeks ago and haven't been able to refill it.
+
+Doctor: That's likely contributing to this. Let me check you out. Blood pressure is 152 over 96, heart rate is 92, temp 98.3, oxygen sat 93 on room air. Lungs have bilateral basilar crackles. I'm seeing 2+ pitting edema in both ankles.
+
+Doctor: This is a CHF exacerbation, ICD-10 I50.9, likely triggered by stopping your ACE inhibitor. I'm going to increase your Furosemide from 20 mg to 40 mg by mouth daily. We need to restart your Lisinopril 10 mg daily. Continue Carvedilol 12.5 mg twice daily.
+
+Doctor: I also want a BNP level, a chest X-ray, and a basic metabolic panel today. Restrict your fluid intake to two liters per day and weigh yourself every morning. If you gain more than three pounds in a day or your breathing gets worse, go to the ER.
+
+Doctor: I need to see you back in one week.
+
+Patient: Thank you, Doctor. I won't let my medication run out again.

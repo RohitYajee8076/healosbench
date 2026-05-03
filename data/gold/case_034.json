@@ -1,0 +1,26 @@
+{
+  "chief_complaint": "Watery diarrhea for four days with stomach cramps, six to seven episodes daily",
+  "vitals": {
+    "bp": "110/68",
+    "hr": 86,
+    "temp_f": 98.8,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Acute infectious gastroenteritis",
+      "icd10": "A09"
+    }
+  ],
+  "plan": [
+    "Oral rehydration with Pedialyte or similar",
+    "BRAT diet: bananas, rice, applesauce, toast",
+    "Avoid dairy and fatty foods",
+    "Return if diarrhea persists beyond 3 more days, blood in stool, high fever, or inability to keep fluids down"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

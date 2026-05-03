@@ -1,0 +1,40 @@
+{
+  "chief_complaint": "Persistent cough for three weeks with yellowish mucus production",
+  "vitals": {
+    "bp": "128/82",
+    "hr": 78,
+    "temp_f": 98.9,
+    "spo2": 97
+  },
+  "medications": [
+    {
+      "name": "Azithromycin",
+      "dose": "250 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Guaifenesin",
+      "dose": "400 mg",
+      "frequency": "every 4 hours PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute bronchitis",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Start Azithromycin 250 mg daily for 5 days",
+    "Guaifenesin 400 mg every 4 hours as needed",
+    "Push fluids and rest",
+    "Avoid irritants",
+    "Return if cough does not improve in one week or high fever develops"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Ensure cough and infection have resolved"
+  }
+}

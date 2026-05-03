@@ -1,0 +1,27 @@
+{
+  "name": "@healosbench/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "tsc",
+    "eval": "bun src/cli.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "@healosbench/db": "workspace:*",
+    "@healosbench/env": "workspace:*",
+    "@healosbench/llm": "workspace:*",
+    "@healosbench/shared": "workspace:*",
+    "fuse.js": "^7.0.0",
+    "fuzzball": "^2.1.0",
+    "uuid": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/uuid": "^10.0.0",
+    "bun-types": "^1.3.13",
+    "typescript": "^5.7.0"
+  }
+}

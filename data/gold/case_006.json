@@ -1,0 +1,40 @@
+{
+  "chief_complaint": "Anxiety for four months with insomnia, poor concentration, racing heart, and GI symptoms",
+  "vitals": {
+    "bp": "124/78",
+    "hr": 88,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Sertraline (Zoloft)",
+      "dose": "25 mg, increase to 50 mg after one week",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Hydroxyzine",
+      "dose": "25 mg",
+      "frequency": "TID PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Generalized anxiety disorder",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Start Sertraline 25 mg daily, increase to 50 mg after one week",
+    "Hydroxyzine 25 mg up to three times daily as needed for acute anxiety",
+    "Order TSH to rule out thyroid dysfunction",
+    "Referral to therapist for cognitive behavioral therapy",
+    "Do not stop Sertraline abruptly"
+  ],
+  "follow_up": {
+    "interval_days": 28,
+    "reason": "Assess response to medication and therapy"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "chief_complaint": "Worsening wheezing, cough, and shortness of breath for one week with thicker greenish sputum in patient with COPD",
+  "vitals": {
+    "bp": "134/82",
+    "hr": 88,
+    "temp_f": 99.2,
+    "spo2": 91
+  },
+  "medications": [
+    {
+      "name": "Prednisone",
+      "dose": "40 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Azithromycin",
+      "dose": "500 mg day 1, then 250 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Tiotropium (Spiriva)",
+      "dose": "18 mcg",
+      "frequency": "daily",
+      "route": "inhaled"
+    },
+    {
+      "name": "Albuterol-Ipratropium (DuoNeb)",
+      "dose": "nebulizer",
+      "frequency": "PRN",
+      "route": "inhaled (nebulizer)"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute exacerbation of COPD",
+      "icd10": "J44.1"
+    }
+  ],
+  "plan": [
+    "Prednisone 40 mg daily for 5 days",
+    "Azithromycin 500 mg today then 250 mg daily for 4 more days",
+    "Continue Tiotropium 18 mcg inhaled daily",
+    "Continue Albuterol-Ipratropium nebulizer as needed",
+    "Smoking cessation referral",
+    "Discuss Varenicline at next visit",
+    "Go to ER if breathing worsens"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Reassess COPD exacerbation response to treatment"
+  }
+}

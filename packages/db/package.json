@@ -1,0 +1,20 @@
+{
+  "name": "@healosbench/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "push": "drizzle-kit push",
+    "generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.36.0",
+    "@healosbench/env": "workspace:*"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.29.0",
+    "typescript": "^5.7.0"
+  }
+}

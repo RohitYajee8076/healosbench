@@ -1,0 +1,23 @@
+Doctor: Good morning. What's troubling you?
+
+Patient: I twisted my ankle playing basketball yesterday. It's swollen and I can barely walk on it.
+
+Doctor: Which ankle?
+
+Patient: Left.
+
+Doctor: Any popping sound when it happened?
+
+Patient: I heard a pop, yeah.
+
+Doctor: Let me examine you. BP 118/74, pulse 72. Left ankle has significant swelling and ecchymosis over the lateral malleolus. Tender over the anterior talofibular ligament. Negative Ottawa ankle rules for fracture - you can bear weight, and there's no bony tenderness at the posterior edge of the malleoli or at the base of the fifth metatarsal.
+
+Doctor: This is a lateral ankle sprain, grade 2. I'm going to put you in an ankle brace. RICE protocol - rest, ice 20 minutes every two hours, compression with the brace, and elevation above heart level.
+
+Doctor: For pain, Acetaminophen 500 mg by mouth every six hours. I'd also like you to start gentle range-of-motion exercises in three to five days once the acute swelling goes down.
+
+Doctor: Come back in two weeks. If you can't bear weight at all by tomorrow, or if the swelling gets significantly worse, go to the ER for X-rays.
+
+Patient: No X-ray today?
+
+Doctor: Based on the Ottawa rules, you don't need one today. But if things change, we will.

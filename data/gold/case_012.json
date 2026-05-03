@@ -1,0 +1,39 @@
+{
+  "chief_complaint": "Sore throat, very painful, started yesterday",
+  "vitals": {
+    "bp": "114/70",
+    "hr": 82,
+    "temp_f": 101.2,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Amoxicillin",
+      "dose": "500 mg",
+      "frequency": "TID",
+      "route": "oral"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "400 mg",
+      "frequency": "every 6 hours PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Streptococcal pharyngitis",
+      "icd10": "J02.0"
+    }
+  ],
+  "plan": [
+    "Amoxicillin 500 mg TID for 10 days",
+    "Ibuprofen 400 mg every 6 hours as needed for pain and fever",
+    "Rest and fluids",
+    "Stay home from work for 24 hours after starting antibiotic"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

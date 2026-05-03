@@ -1,0 +1,40 @@
+{
+  "chief_complaint": "Acute right big toe pain, third gout attack this year",
+  "vitals": {
+    "bp": "130/84",
+    "hr": 78,
+    "temp_f": 99.0,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Colchicine",
+      "dose": "1.2 mg then 0.6 mg",
+      "frequency": "1.2 mg now, 0.6 mg in 1 hour, then 0.6 mg BID",
+      "route": "oral"
+    },
+    {
+      "name": "Indomethacin",
+      "dose": "50 mg",
+      "frequency": "TID",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute gout flare, right first MTP joint",
+      "icd10": "M10.071"
+    }
+  ],
+  "plan": [
+    "Colchicine 1.2 mg now, 0.6 mg in 1 hour, then 0.6 mg BID until flare resolves",
+    "Indomethacin 50 mg TID with food for 5 days",
+    "Check uric acid level today",
+    "Discuss Allopurinol for long-term therapy at follow-up",
+    "Limit alcohol and purine-rich foods"
+  ],
+  "follow_up": {
+    "interval_days": 14,
+    "reason": "Discuss initiating Allopurinol for urate-lowering therapy"
+  }
+}

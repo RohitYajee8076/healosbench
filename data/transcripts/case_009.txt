@@ -1,0 +1,25 @@
+Doctor: Mr. Williams, what brings you in today?
+
+Patient: My right knee has been killing me. It's been swollen and stiff for about two weeks.
+
+Doctor: Any injury or trauma to the knee?
+
+Patient: No, it just started hurting gradually. Getting worse when I walk up stairs or squat.
+
+Doctor: Any locking, catching, or giving way?
+
+Patient: Sometimes it feels like it catches, but no giving way.
+
+Doctor: Any redness or warmth?
+
+Patient: A little swollen but not really red or warm.
+
+Doctor: Let me examine you. Vitals are blood pressure 132 over 84, pulse 70, temp 98.6, pulse ox 98. On exam, right knee has mild effusion, no erythema or warmth. Medial joint line tenderness. McMurray test is negative. Range of motion is slightly limited due to pain.
+
+Doctor: Given your age of 58 and the gradual onset, this is most likely osteoarthritis of the right knee. I'm going to order X-rays to confirm.
+
+Doctor: For now, Naproxen 500 mg by mouth twice a day with food. I'd also recommend starting physical therapy. If the X-rays confirm osteoarthritis and conservative measures don't help, we can discuss a cortisone injection.
+
+Doctor: Let's follow up in six weeks.
+
+Patient: Alright, thank you.

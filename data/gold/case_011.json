@@ -1,0 +1,37 @@
+{
+  "chief_complaint": "Upper abdominal pain for one week, worse after eating, with nighttime heartburn",
+  "vitals": {
+    "bp": "120/74",
+    "hr": 76,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Omeprazole (Prilosec)",
+      "dose": "20 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Gastritis",
+      "icd10": null
+    },
+    {
+      "description": "Possible peptic ulcer disease",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Start Omeprazole 20 mg daily before breakfast",
+    "Avoid spicy foods, alcohol, and NSAIDs",
+    "Return immediately if vomiting blood or black stools",
+    "Consider endoscopy if symptoms persist"
+  ],
+  "follow_up": {
+    "interval_days": 28,
+    "reason": "Assess response to treatment"
+  }
+}

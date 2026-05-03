@@ -1,0 +1,41 @@
+{
+  "chief_complaint": "Hypertension follow-up, blood pressure not at goal",
+  "vitals": {
+    "bp": "148/92",
+    "hr": 68,
+    "temp_f": 98.6,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Amlodipine",
+      "dose": "5 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Hydrochlorothiazide",
+      "dose": "25 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Essential hypertension, uncontrolled",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Add Hydrochlorothiazide 25 mg daily",
+    "Continue Amlodipine 5 mg daily",
+    "Reduce sodium intake to under 2 grams per day",
+    "Exercise 30 minutes of walking at least 5 days per week",
+    "Continue home blood pressure monitoring and keep a log",
+    "Check potassium level at next visit"
+  ],
+  "follow_up": {
+    "interval_days": 42,
+    "reason": "Recheck blood pressure control on dual therapy"
+  }
+}

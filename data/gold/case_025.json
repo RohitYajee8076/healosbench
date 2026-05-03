@@ -1,0 +1,46 @@
+{
+  "chief_complaint": "Follow-up for elevated cholesterol results",
+  "vitals": {
+    "bp": "126/82",
+    "hr": 70,
+    "temp_f": 98.6,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Atorvastatin (Lipitor)",
+      "dose": "20 mg",
+      "frequency": "daily at bedtime",
+      "route": "oral"
+    },
+    {
+      "name": "Fish oil (Omega-3 fatty acids)",
+      "dose": "1000 mg",
+      "frequency": "twice daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Hyperlipidemia",
+      "icd10": "E78.5"
+    },
+    {
+      "description": "Hypertriglyceridemia",
+      "icd10": "E78.1"
+    }
+  ],
+  "plan": [
+    "Start Atorvastatin 20 mg daily at bedtime",
+    "Start fish oil 1000 mg twice daily",
+    "Diet modifications: increase fruits, vegetables, whole grains; reduce saturated fats and processed foods",
+    "Exercise at least 150 minutes per week",
+    "Recheck lipid panel in 3 months",
+    "Liver function tests at next visit",
+    "Call if unexplained muscle pain develops"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Recheck lipid panel and liver function on statin therapy"
+  }
+}

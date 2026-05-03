@@ -1,0 +1,39 @@
+{
+  "chief_complaint": "Severe headache for two days, right-sided, throbbing",
+  "vitals": {
+    "bp": "118/76",
+    "hr": 68,
+    "temp_f": 98.2,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Sumatriptan",
+      "dose": "50 mg",
+      "frequency": "at onset of migraine, may repeat after 2 hours PRN",
+      "route": "oral"
+    },
+    {
+      "name": "Topiramate",
+      "dose": "25 mg",
+      "frequency": "daily at bedtime",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Migraine without aura",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Start Sumatriptan 50 mg at migraine onset, may repeat after 2 hours",
+    "Start Topiramate 25 mg at bedtime for migraine prevention",
+    "Keep a headache diary",
+    "Avoid known migraine triggers"
+  ],
+  "follow_up": {
+    "interval_days": 30,
+    "reason": "Evaluate efficacy of preventive medication"
+  }
+}

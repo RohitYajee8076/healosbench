@@ -1,0 +1,27 @@
+Doctor: Good morning, Mr. Thompson. What brings you in today?
+
+Patient: Hi, Doctor. I've been having this persistent cough for about three weeks now. It started out dry, but now I'm coughing up some yellowish mucus.
+
+Doctor: I see. Any fever, chills, or night sweats?
+
+Patient: I had a low-grade fever a few days ago, maybe around 100, but it seems to have gone away.
+
+Doctor: Any shortness of breath or chest tightness?
+
+Patient: A little bit of chest tightness when I cough hard, but no real shortness of breath.
+
+Doctor: Are you a smoker?
+
+Patient: No, I quit about five years ago. Smoked for about ten years before that.
+
+Doctor: Alright. Let me check your vitals. Your blood pressure is 128 over 82, heart rate is 78, temperature is 98.9 degrees Fahrenheit, and your oxygen saturation is 97 percent. Let me listen to your lungs.
+
+Doctor: I'm hearing some mild crackles in the right lower lobe. Given the productive cough lasting three weeks with the history of fever, I'm suspecting acute bronchitis potentially transitioning to a lower respiratory infection.
+
+Doctor: I'm going to start you on Azithromycin, 250 milligrams, take one tablet by mouth daily for five days. I also want you to use Guaifenesin 400 mg by mouth every four hours as needed for the mucus. Push fluids, rest, and avoid irritants.
+
+Patient: Okay, sounds good.
+
+Doctor: If the cough doesn't improve in a week or you develop a high fever, come back in. Otherwise, let's follow up in two weeks to make sure everything has cleared up.
+
+Patient: Will do. Thank you, Doctor.

@@ -1,0 +1,27 @@
+Doctor: Hello, Mrs. Kim. You're here for your annual physical, and I also see a note that you want to discuss some insomnia?
+
+Patient: Yes. Everything else is fine, but I just cannot sleep. It takes me over an hour to fall asleep, and then I wake up at 3 AM and can't go back to sleep.
+
+Doctor: How long has this been happening?
+
+Patient: About six weeks.
+
+Doctor: Any stressors, changes at work or home?
+
+Patient: Work has been really stressful. New project with a tight deadline.
+
+Doctor: Are you consuming caffeine? Screen time before bed?
+
+Patient: I have coffee in the afternoon, and I do scroll on my phone in bed.
+
+Doctor: Okay. Vitals for your annual: BP 122/76, HR 68, temp 98.5, SpO2 99. Everything else on your physical is within normal limits.
+
+Doctor: For the insomnia, I want to start with sleep hygiene before medications. No caffeine after noon. No screens for at least an hour before bed. Keep a consistent sleep and wake time. Keep the bedroom cool and dark.
+
+Doctor: If these measures don't help in two weeks, call us and we can discuss Melatonin 3 mg at bedtime or a short course of a sleep aid.
+
+Doctor: For your annual, I'm ordering your routine labs - CBC, CMP, lipid panel, and TSH. You're also due for a mammogram, so I'll put in that referral.
+
+Doctor: Follow up in three months for annual lab review, or sooner if the insomnia doesn't improve.
+
+Patient: Thanks, Doctor. I'll try cutting the coffee.

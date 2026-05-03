@@ -1,0 +1,26 @@
+{
+  "chief_complaint": "Episodes of heart racing three times this week, lasting about ten minutes, with lightheadedness",
+  "vitals": {
+    "bp": "116/74",
+    "hr": 72,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [],
+  "diagnoses": [
+    {
+      "description": "Palpitations",
+      "icd10": "R00.2"
+    }
+  ],
+  "plan": [
+    "Order 14-day cardiac event monitor",
+    "Order TSH, CBC, and basic metabolic panel",
+    "Reduce caffeine to one cup per day or switch to decaf",
+    "Call 911 if episode with chest pain, syncope, or lasting over 30 minutes"
+  ],
+  "follow_up": {
+    "interval_days": 21,
+    "reason": "Review cardiac monitor data and lab results"
+  }
+}

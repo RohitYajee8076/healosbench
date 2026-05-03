@@ -1,0 +1,33 @@
+{
+  "chief_complaint": "Dizziness with room spinning for two days, triggered by positional changes",
+  "vitals": {
+    "bp": "126/78",
+    "hr": 72,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Meclizine",
+      "dose": "25 mg",
+      "frequency": "TID PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Benign paroxysmal positional vertigo (BPPV)",
+      "icd10": "H81.10"
+    }
+  ],
+  "plan": [
+    "Epley maneuver performed in office",
+    "Sleep propped up tonight, avoid lying flat",
+    "Meclizine 25 mg TID as needed if vertigo persists",
+    "Return if symptoms recur or do not resolve within one week"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if symptoms persist or recur"
+  }
+}

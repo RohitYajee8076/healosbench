@@ -1,0 +1,40 @@
+{
+  "chief_complaint": "Bee sting on left forearm one hour ago with local redness and swelling",
+  "vitals": {
+    "bp": "118/72",
+    "hr": 70,
+    "temp_f": 98.5,
+    "spo2": 100
+  },
+  "medications": [
+    {
+      "name": "Diphenhydramine (Benadryl)",
+      "dose": "25 mg",
+      "frequency": "every 6 hours PRN",
+      "route": "oral"
+    },
+    {
+      "name": "Hydrocortisone cream 1%",
+      "dose": "1%",
+      "frequency": "twice daily",
+      "route": "topical"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Local reaction to insect sting",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Ice to sting site 15 minutes at a time",
+    "Diphenhydramine 25 mg every 6 hours as needed for itching",
+    "Hydrocortisone cream 1% to sting site twice daily",
+    "Call 911 if hives, throat swelling, difficulty breathing, or faintness develop",
+    "Consider allergy testing given family history"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": null
+  }
+}

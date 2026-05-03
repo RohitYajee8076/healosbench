@@ -1,0 +1,57 @@
+{
+  "chief_complaint": "Post-myocardial infarction follow-up, three months post event",
+  "vitals": {
+    "bp": "118/72",
+    "hr": 58,
+    "temp_f": 98.4,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Aspirin",
+      "dose": "81 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Clopidogrel",
+      "dose": "75 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Metoprolol succinate",
+      "dose": "50 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "80 mg",
+      "frequency": "daily at bedtime",
+      "route": "oral"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "5 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Status post myocardial infarction, improving",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Continue all current medications",
+    "Continue cardiac rehabilitation",
+    "Continue dual antiplatelet therapy for at least 12 months total",
+    "Repeat echocardiogram at 6 months post-MI"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Ongoing post-MI management and monitoring"
+  }
+}

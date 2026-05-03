@@ -1,0 +1,52 @@
+{
+  "chief_complaint": "Bilateral leg swelling for three weeks, fatigue, and frothy urine with proteinuria",
+  "vitals": {
+    "bp": "146/92",
+    "hr": 78,
+    "temp_f": 98.4,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Acetaminophen",
+      "dose": "500 mg",
+      "frequency": "TID",
+      "route": "oral"
+    },
+    {
+      "name": "Furosemide",
+      "dose": "20 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Amlodipine",
+      "dose": "5 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Suspected nephrotic syndrome",
+      "icd10": "N04.9"
+    },
+    {
+      "description": "NSAID-induced nephropathy",
+      "icd10": "N14.0"
+    }
+  ],
+  "plan": [
+    "Stop Ibuprofen immediately",
+    "Switch to Acetaminophen 500 mg TID for back pain",
+    "Start Furosemide 20 mg daily for edema",
+    "Start Amlodipine 5 mg daily for blood pressure",
+    "Order BMP, urinalysis with microscopy, urine protein-to-creatinine ratio, albumin, renal ultrasound",
+    "Urgent nephrology referral",
+    "Possible kidney biopsy pending results"
+  ],
+  "follow_up": {
+    "interval_days": 7,
+    "reason": "Review labs and coordinate with nephrology"
+  }
+}

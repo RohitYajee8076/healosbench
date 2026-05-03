@@ -1,0 +1,21 @@
+Doctor: So, Mr. Peterson, you're here because of some numbness in your hand?
+
+Patient: Yeah, mostly my thumb, index finger, and middle finger on my right hand. It wakes me up at night. I shake my hand and it gets a little better.
+
+Doctor: How long?
+
+Patient: A few months, but it's gotten worse recently.
+
+Doctor: What do you do for work?
+
+Patient: I'm a data entry clerk. I type all day.
+
+Doctor: Let me test a few things. Tinel sign is positive over the right carpal tunnel. Phalen test reproduces the tingling after about 15 seconds. Grip strength is mildly reduced on the right.
+
+Doctor: Vitals: BP 120/76, HR 70.
+
+Doctor: This is carpal tunnel syndrome, ICD-10 G56.00. I'm prescribing a wrist splint to wear at night. Take Naproxen 220 mg by mouth twice daily as needed for discomfort.
+
+Doctor: I'd also recommend ergonomic modifications at your workstation - a wrist rest, proper keyboard height. If symptoms don't improve in six weeks, we'll consider nerve conduction studies and possibly a cortisone injection.
+
+Doctor: Follow up in six weeks.

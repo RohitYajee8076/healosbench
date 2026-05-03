@@ -1,0 +1,21 @@
+Doctor: Hello, Mr. Pham. I see you're here for a wound check on your left foot?
+
+Patient: Yeah, I have diabetes and I got a cut on the bottom of my foot about a week ago. It's not healing and it looks infected now.
+
+Doctor: Let me take a look. I see a 2-centimeter ulcer on the plantar surface of the left foot, first metatarsal head. There's surrounding erythema extending about 2 centimeters, some purulent drainage, and a foul odor. I'm probing the wound - it does not probe to bone.
+
+Doctor: Vitals: BP 144/88, HR 82, temp 100.4, SpO2 98. Your glucose today is 242.
+
+Doctor: This is a diabetic foot ulcer with cellulitis, ICD-10 L97.529 for the ulcer and L03.116 for the cellulitis.
+
+Doctor: I'm going to start you on Amoxicillin-clavulanate 875/125 mg by mouth twice daily for fourteen days. We need to clean and dress this wound - I'm doing a debridement today. Apply Silvadene cream, that's silver sulfadiazine 1%, to the wound daily and cover with gauze.
+
+Doctor: Strict non-weight-bearing on the left foot. Use crutches or a wheelchair. I'm also referring you to wound care clinic for twice-weekly dressing changes.
+
+Doctor: Your blood sugar is poorly controlled, which impairs healing. I see you're on Insulin glargine, Lantus, 30 units subcutaneous at bedtime and Insulin lispro, Humalog, sliding scale before meals. We need to tighten your sliding scale. Are you checking your sugars regularly?
+
+Patient: Not as often as I should.
+
+Doctor: This wound will not heal if your sugars stay this high. Check before every meal and at bedtime. Follow up in one week. If the redness spreads, you develop streaking up the leg, or fever gets worse, go to the ER.
+
+Patient: Understood, Doctor.

@@ -1,0 +1,23 @@
+Doctor: Mr. Reeves, you're here about your blood sugar? I got a message from the lab.
+
+Patient: Yes, my primary care doctor ordered fasting labs and they called me saying my blood sugar was high. I don't really have symptoms though.
+
+Doctor: Your fasting glucose was 186 mg/dL, and your hemoglobin A1c came back at 8.2 percent. That confirms a new diagnosis of type 2 diabetes.
+
+Patient: Wow. Both my parents are diabetic, so I guess it was a matter of time.
+
+Doctor: Family history is a significant risk factor. Let me get your vitals. BP 138/84, HR 74, temp 98.6, SpO2 99. Your BMI is 32.
+
+Doctor: I'm going to start you on Metformin 500 mg by mouth twice daily. Take it with meals to minimize stomach upset. After two weeks, if you tolerate it, we'll increase to 1000 mg twice daily.
+
+Doctor: I'm also prescribing a glucometer and test strips. Check your fasting blood sugar every morning and keep a log.
+
+Doctor: Dietary counseling is critical. I'm referring you to a registered dietitian. Aim for 30 minutes of moderate exercise most days. Weight loss of even 5 to 10 percent of body weight can make a significant difference.
+
+Doctor: I also want to order a urine microalbumin, lipid panel, and an eye exam referral for diabetic screening.
+
+Doctor: Let's see you back in one month to check how you're adjusting to the medication.
+
+Patient: This is a lot to take in.
+
+Doctor: I know. Take it one step at a time. The dietitian will be very helpful.

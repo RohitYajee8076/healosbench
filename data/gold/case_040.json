@@ -1,0 +1,31 @@
+{
+  "chief_complaint": "Vaginal itching and thick white discharge for five days, OTC treatment failed",
+  "vitals": {
+    "bp": null,
+    "hr": null,
+    "temp_f": 98.4,
+    "spo2": null
+  },
+  "medications": [
+    {
+      "name": "Fluconazole (Diflucan)",
+      "dose": "150 mg",
+      "frequency": "once",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Vulvovaginal candidiasis",
+      "icd10": "B37.3"
+    }
+  ],
+  "plan": [
+    "Fluconazole 150 mg single dose",
+    "Return if symptoms not resolved in one week"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if symptoms persist after treatment"
+  }
+}

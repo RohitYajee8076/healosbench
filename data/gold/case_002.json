@@ -1,0 +1,59 @@
+{
+  "chief_complaint": "Diabetes follow-up",
+  "vitals": {
+    "bp": "142/88",
+    "hr": 72,
+    "temp_f": 98.4,
+    "spo2": 98
+  },
+  "medications": [
+    {
+      "name": "Metformin",
+      "dose": "1000 mg",
+      "frequency": "BID",
+      "route": "oral"
+    },
+    {
+      "name": "Glipizide",
+      "dose": "5 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Lisinopril",
+      "dose": "20 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Empagliflozin (Jardiance)",
+      "dose": "10 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Type 2 diabetes mellitus",
+      "icd10": null
+    },
+    {
+      "description": "Hypertension",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Increase Lisinopril from 10 mg to 20 mg daily",
+    "Add Jardiance (empagliflozin) 10 mg daily",
+    "Continue Metformin 1000 mg BID",
+    "Continue Glipizide 5 mg daily",
+    "Order comprehensive metabolic panel",
+    "Order repeat A1c in 3 months",
+    "Continue home blood sugar monitoring",
+    "Moderate carbohydrate intake"
+  ],
+  "follow_up": {
+    "interval_days": 90,
+    "reason": "Diabetes and hypertension management review"
+  }
+}

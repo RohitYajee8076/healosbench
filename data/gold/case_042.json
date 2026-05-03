@@ -1,0 +1,42 @@
+{
+  "chief_complaint": "Burning retrosternal chest pain for one week, worse after eating and lying down, with acid reflux",
+  "vitals": {
+    "bp": "124/76",
+    "hr": 70,
+    "temp_f": 98.5,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Pantoprazole",
+      "dose": "40 mg",
+      "frequency": "daily",
+      "route": "oral"
+    },
+    {
+      "name": "Acetaminophen",
+      "dose": "500 mg",
+      "frequency": "PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Gastroesophageal reflux disease (GERD)",
+      "icd10": "K21.0"
+    }
+  ],
+  "plan": [
+    "Pantoprazole 40 mg daily before breakfast for 8 weeks",
+    "Stop ibuprofen, switch to Acetaminophen for knee pain",
+    "Avoid eating within 3 hours of bedtime",
+    "Elevate head of bed",
+    "Reduce spicy and acidic foods, limit coffee and alcohol",
+    "Weight loss if possible",
+    "Consider upper endoscopy if no improvement in 4 weeks"
+  ],
+  "follow_up": {
+    "interval_days": 56,
+    "reason": "Assess GERD response to PPI therapy"
+  }
+}

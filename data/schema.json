@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ClinicalExtraction",
+  "type": "object",
+  "required": ["chief_complaint", "vitals", "medications", "diagnoses", "plan", "follow_up"],
+  "additionalProperties": false,
+  "properties": {
+    "chief_complaint": {
+      "type": "string",
+      "description": "The patient's primary reason for the visit"
+    },
+    "vitals": {
+      "type": "object",
+      "properties": {
+        "bp": { "type": ["string", "null"], "description": "Blood pressure reading e.g. 120/80" },
+        "hr": { "type": ["integer", "null"], "description": "Heart rate in bpm" },
+        "temp_f": { "type": ["number", "null"], "description": "Temperature in Fahrenheit" },
+        "spo2": { "type": ["integer", "null"], "description": "Oxygen saturation percentage" }
+      },
+      "additionalProperties": false
+    },
+    "medications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "dose", "frequency", "route"],
+        "properties": {
+          "name": { "type": "string" },
+          "dose": { "type": "string" },
+          "frequency": { "type": "string" },
+          "route": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "diagnoses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["description"],
+        "properties": {
+          "description": { "type": "string" },
+          "icd10": { "type": ["string", "null"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "plan": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "follow_up": {
+      "type": "object",
+      "properties": {
+        "interval_days": { "type": ["integer", "null"] },
+        "reason": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    }
+  }
+}

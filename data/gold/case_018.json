@@ -1,0 +1,37 @@
+{
+  "chief_complaint": "Right shoulder pain for one month, worse with overhead reaching and sleeping on that side",
+  "vitals": {
+    "bp": "122/80",
+    "hr": 66,
+    "temp_f": 98.4,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Meloxicam",
+      "dose": "15 mg",
+      "frequency": "daily",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Shoulder impingement syndrome",
+      "icd10": null
+    },
+    {
+      "description": "Rotator cuff tendinopathy",
+      "icd10": null
+    }
+  ],
+  "plan": [
+    "Physical therapy referral for rotator cuff strengthening and stretching",
+    "Meloxicam 15 mg daily with food for 2 weeks",
+    "Avoid overhead activities and tennis until cleared by PT",
+    "MRI if not improving at follow-up"
+  ],
+  "follow_up": {
+    "interval_days": 56,
+    "reason": "Reassess shoulder and response to physical therapy"
+  }
+}

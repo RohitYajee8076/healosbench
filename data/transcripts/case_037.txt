@@ -1,0 +1,21 @@
+Doctor: Good afternoon, Mr. Santos. How have you been since your heart attack three months ago?
+
+Patient: Better, Doctor. I've been doing the cardiac rehab. I still get a little short of breath with heavy exertion, but overall much improved.
+
+Doctor: That's good to hear. Any chest pain?
+
+Patient: No chest pain at all.
+
+Doctor: Let me review your medications. You're on Aspirin 81 mg daily, Clopidogrel 75 mg daily, Metoprolol succinate 50 mg daily, Atorvastatin 80 mg at bedtime, and Lisinopril 5 mg daily. Any issues with any of those?
+
+Patient: No problems. I'm taking them all every day.
+
+Doctor: Great. Vitals: BP 118/72, HR 58, temp 98.4, SpO2 98. You look well. Heart sounds are regular, no murmurs. Lungs are clear.
+
+Doctor: Your recent echo showed an ejection fraction of 45 percent, improved from 35 percent at discharge. LDL is down to 62. Wonderful progress.
+
+Doctor: Continue all current medications. Keep up with cardiac rehab. I want to see you in three months, and we'll repeat the echo at six months post-MI. Continue the dual antiplatelet therapy for at least twelve months total.
+
+Patient: Thank you, Doctor. I feel like I've been given a second chance.
+
+Doctor: You're doing all the right things. Keep it up.

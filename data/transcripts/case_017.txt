@@ -1,0 +1,25 @@
+Doctor: Mr. Brooks, you're here for a skin check?
+
+Patient: Yeah, I noticed this mole on my back has changed. My wife said it looks bigger and darker.
+
+Doctor: How long have you noticed the change?
+
+Patient: Maybe two or three months.
+
+Doctor: Any itching, bleeding, or crusting?
+
+Patient: It bled a little last week when I scratched it.
+
+Doctor: Let me take a look. I see a 9mm irregularly bordered, asymmetric, darkly pigmented lesion on the upper back with color variation - brown, dark brown, and a small area of black. This meets several ABCDE criteria.
+
+Doctor: I didn't check full vitals today as this is a dermatologic visit.
+
+Doctor: I'm concerned about this lesion. I'm going to do a punch biopsy today and send it to pathology. We should have results in about a week.
+
+Doctor: After the biopsy, keep the area clean and dry. Apply Mupirocin 2% ointment to the biopsy site three times daily for five days to prevent infection. Cover with a bandage.
+
+Doctor: My office will call you as soon as the pathology results come in, and we'll schedule a follow-up to discuss next steps. If it turns out to be melanoma, we'll refer you to a dermatologic surgeon.
+
+Patient: That sounds scary.
+
+Doctor: Let's not get ahead of ourselves. Many biopsied lesions come back benign. But it's important to check.

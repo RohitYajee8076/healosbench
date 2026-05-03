@@ -1,0 +1,38 @@
+{
+  "chief_complaint": "Right ear pain for two days, throbbing",
+  "vitals": {
+    "bp": "120/78",
+    "hr": 76,
+    "temp_f": 100.2,
+    "spo2": 99
+  },
+  "medications": [
+    {
+      "name": "Amoxicillin-clavulanate (Augmentin)",
+      "dose": "875/125 mg",
+      "frequency": "BID",
+      "route": "oral"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "200 mg",
+      "frequency": "every 6 hours PRN",
+      "route": "oral"
+    }
+  ],
+  "diagnoses": [
+    {
+      "description": "Acute otitis media, right ear",
+      "icd10": "H66.91"
+    }
+  ],
+  "plan": [
+    "Amoxicillin-clavulanate 875/125 mg BID for 10 days",
+    "Ibuprofen 200 mg every 6 hours as needed for pain",
+    "Return if not improved in 72 hours"
+  ],
+  "follow_up": {
+    "interval_days": null,
+    "reason": "Only if not improved in 72 hours"
+  }
+}
